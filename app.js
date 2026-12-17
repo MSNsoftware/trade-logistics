@@ -149,16 +149,18 @@
       "cta.eyebrow": "LET'S CONNECT",
       "cta.title": "One Connection. A Complete Journey.",
       "cta.desc": "Whether you need an international shipment managed from origin to destination, agricultural sourcing, or commercial partnership, select the right inquiry path below.",
-      "cta.email": "Email: [Official ARNIA Email]",
-      "cta.phone": "Phone / WhatsApp: [Official Phone / WhatsApp]",
+      "contact.emailLabel": "Official Email",
+      "contact.p1Name": "Mohammadreza Pouladi",
+      "contact.p2Name": "Poulad Pouladi",
+      "contact.whatsapp": "WhatsApp",
       "cta.location": "Base: Iran — Global Operations",
       "cta.btnLogistics": "Logistics & Transit Inquiry",
       "cta.btnTrade": "Trade & Product Inquiry",
       "cta.btnPartner": "General Partnership",
-      "footer.slogan": "Rooted in Heritage, Driven by Global Vision.",
       "footer.langs": "Languages: English • فارسی • Türkçe • العربية",
       "footer.explore": "Explore",
       "footer.focus": "Our Focus",
+      "footer.contactTitle": "Direct Contact",
       "footer.disclaimer": "ARNIA is a brand focused on international trade and logistics-related services. Specific services are provided directly or coordinated through relevant professional partners, depending on the nature of each project and applicable regulations.",
       "footer.copy": "© 2026 ARNIA. All Rights Reserved.",
       "modal.title": "Start an Inquiry with ARNIA",
@@ -169,7 +171,9 @@
       "modal.submitLogistics": "Submit Logistics Inquiry",
       "modal.submitTrade": "Submit Trade Inquiry",
       "modal.submitPartner": "Submit Partnership Inquiry",
-      "modal.success": "Thank you! Your inquiry has been recorded for review. ARNIA's team will follow up via your provided contact details.",
+      "modal.success": "Your inquiry summary is ready! Send it directly via Email or WhatsApp below to reach ARNIA's team immediately.",
+      "modal.sendEmail": "Send via Email",
+      "modal.sendWa": "Send via WhatsApp",
       "form.name": "Full Name",
       "form.company": "Company Name",
       "form.email": "Business Email",
@@ -336,16 +340,18 @@
       "cta.eyebrow": "شروع همکاری",
       "cta.title": "یک ارتباط واحد. یک مسیر کامل.",
       "cta.desc": "چه به دنبال مدیریت حمل محموله از مبدأ تا مقصد باشید، چه تأمین خشکبار یا همکاری تجاری، مسیر درخواست مناسب خود را انتخاب کنید.",
-      "cta.email": "ایمیل: [ایمیل رسمی ARNIA]",
-      "cta.phone": "تلفن / واتساپ: [شماره رسمی تجاری]",
+      "contact.emailLabel": "ایمیل رسمی",
+      "contact.p1Name": "محمدرضا پولادی",
+      "contact.p2Name": "پولاد پولادی",
+      "contact.whatsapp": "واتساپ",
       "cta.location": "پایگاه: ایران — عملیات بین‌المللی",
       "cta.btnLogistics": "درخواست حمل و ترانزیت",
       "cta.btnTrade": "درخواست تجارت و خشکبار",
       "cta.btnPartner": "همکاری و شراکت تجاری",
-      "footer.slogan": "ریشه‌دار در اصالت، پیشرو با نگاه جهانی.",
       "footer.langs": "زبان‌ها: English • فارسی • Türkçe • العربية",
       "footer.explore": "دسترسی سریع",
       "footer.focus": "حوزه‌های تمرکز",
+      "footer.contactTitle": "ارتباط مستقیم",
       "footer.disclaimer": "آرنیا (ARNIA) برندی فعال در حوزه تجارت بین‌الملل و خدمات مرتبط با لجستیک است. خدمات مشخص به‌صورت مستقیم یا با هماهنگی همکاران حرفه‌ای مرتبط و مطابق با مقررات هر پروژه ارائه می‌شوند.",
       "footer.copy": "© ۲۰۲۶ آرنیا (ARNIA). تمامی حقوق محفوظ است.",
       "modal.title": "ثبت درخواست با آرنیا (ARNIA)",
@@ -356,7 +362,9 @@
       "modal.submitLogistics": "ارسال درخواست حمل‌ونقل",
       "modal.submitTrade": "ارسال استعلام محصول",
       "modal.submitPartner": "ارسال درخواست همکاری",
-      "modal.success": "سپاسگزاریم! درخواست شما ثبت شد و تیم آرنیا از طریق اطلاعات تماس واردشده با شما ارتباط خواهد گرفت.",
+      "modal.success": "خلاصه درخواست شما آماده است! برای ارسال فوری به تیم آرنیا، ایمیل یا واتساپ زیر را بزنید.",
+      "modal.sendEmail": "ارسال با ایمیل",
+      "modal.sendWa": "ارسال با واتساپ",
       "form.name": "نام و نام خانوادگی",
       "form.company": "نام شرکت / مجموعه",
       "form.email": "ایمیل تجاری",
@@ -523,16 +531,18 @@
       "cta.eyebrow": "İLETİŞİME GEÇİN",
       "cta.title": "Tek Bağlantı. Eksiksiz Bir Yolculuk.",
       "cta.desc": "Başlangıçtan varışa yönetilen bir uluslararası sevkiyat, tarım ürünü tedariki veya ticari ortaklık için uygun talep yolunu seçin.",
-      "cta.email": "E-posta: [Resmi ARNIA E-postası]",
-      "cta.phone": "Telefon / WhatsApp: [Resmi Telefon / WhatsApp]",
+      "contact.emailLabel": "Resmi E-posta",
+      "contact.p1Name": "Mohammadreza Pouladi",
+      "contact.p2Name": "Poulad Pouladi",
+      "contact.whatsapp": "WhatsApp",
       "cta.location": "Merkez: İran — Küresel Operasyonlar",
       "cta.btnLogistics": "Lojistik ve Transit Talebi",
       "cta.btnTrade": "Ticaret ve Ürün Talebi",
       "cta.btnPartner": "Genel İş Birliği",
-      "footer.slogan": "Köklü Miras, Küresel Vizyon.",
       "footer.langs": "Diller: English • فارسی • Türkçe • العربية",
       "footer.explore": "Keşfet",
       "footer.focus": "Odak Alanlarımız",
+      "footer.contactTitle": "Doğrudan İletişim",
       "footer.disclaimer": "ARNIA, uluslararası ticaret ve lojistikle ilgili hizmetlere odaklanan bir markadır. Belirli hizmetler, her projenin niteliğine ve geçerli mevzuata bağlı olarak doğrudan sunulur veya ilgili profesyonel iş ortaklarıyla koordine edilir.",
       "footer.copy": "© 2026 ARNIA. Tüm Hakları Saklıdır.",
       "modal.title": "ARNIA ile Talep Oluşturun",
@@ -543,7 +553,9 @@
       "modal.submitLogistics": "Lojistik Talebi Gönder",
       "modal.submitTrade": "Ticaret Talebi Gönder",
       "modal.submitPartner": "İş Birliği Talebi Gönder",
-      "modal.success": "Teşekkür ederiz! Talebiniz incelenmek üzere kaydedildi. ARNIA ekibi paylaştığınız iletişim bilgilerinden size dönüş yapacaktır.",
+      "modal.success": "Talep özetiniz hazır! ARNIA ekibine hemen iletmek için aşağıdaki E-posta veya WhatsApp bağlantısını kullanın.",
+      "modal.sendEmail": "E-posta ile Gönder",
+      "modal.sendWa": "WhatsApp ile Gönder",
       "form.name": "Ad Soyad",
       "form.company": "Şirket Adı",
       "form.email": "Kurumsal E-posta",
@@ -710,16 +722,18 @@
       "cta.eyebrow": "لنبدأ التعاون",
       "cta.title": "اتصال واحد. رحلة مكتملة.",
       "cta.desc": "سواء كنت بحاجة إلى إدارة شحنة دولية من المنشأ إلى الوجهة، أو توريد منتجات زراعية، أو شراكة تجارية، اختر مسار الطلب المناسب أدناه.",
-      "cta.email": "البريد الإلكتروني: [البريد الرسمي لآرنيا]",
-      "cta.phone": "الهاتف / واتساب: [الرقم التجاري الرسمي]",
+      "contact.emailLabel": "البريد الإلكتروني الرسمي",
+      "contact.p1Name": "محمدرضا بولادي",
+      "contact.p2Name": "بولاد بولادي",
+      "contact.whatsapp": "واتساب",
       "cta.location": "المقر: إيران — عمليات دولية",
       "cta.btnLogistics": "طلب شحن وترانزيت",
       "cta.btnTrade": "طلب تجارة ومنتجات",
       "cta.btnPartner": "شراكة وتعاون عام",
-      "footer.slogan": "جذور راسخة في الأصالة، ورؤية عالمية طموحة.",
       "footer.langs": "اللغات: English • فارسی • Türkçe • العربية",
       "footer.explore": "استكشف",
       "footer.focus": "مجالات تركيزنا",
+      "footer.contactTitle": "تواصل مباشر",
       "footer.disclaimer": "آرنيا (ARNIA) علامة تجارية تركز على التجارة الدولية والخدمات اللوجستية. تُقدّم الخدمات المحددة مباشرة أو بالتنسيق مع شركاء مهنيين مؤهلين وفقاً لطبيعة كل مشروع واللوائح المعمول بها.",
       "footer.copy": "© 2026 آرنيا (ARNIA). جميع الحقوق محفوظة.",
       "modal.title": "تقديم طلب إلى آرنيا (ARNIA)",
@@ -730,7 +744,9 @@
       "modal.submitLogistics": "إرسال طلب اللوجستيات",
       "modal.submitTrade": "إرسال طلب التجارة",
       "modal.submitPartner": "إرسال طلب الشراكة",
-      "modal.success": "شكراً لك! تم تسجيل طلبك للمراجعة، وسيتواصل معك فريق آرنيا عبر بيانات الاتصال المقدمة.",
+      "modal.success": "ملخص طلبك جاهز! أرسله مباشرة عبر البريد الإلكتروني أو واتساب أدناه للتواصل الفوري مع فريق آرنيا.",
+      "modal.sendEmail": "إرسال عبر البريد",
+      "modal.sendWa": "إرسال عبر واتساب",
       "form.name": "الاسم الكامل",
       "form.company": "اسم الشركة / المؤسسة",
       "form.email": "البريد الإلكتروني التجاري",
@@ -962,6 +978,9 @@
   // 3-Tab Inquiry Modal
   const modalBackdrop = document.getElementById("modalBackdrop");
   const modalFeedback = document.getElementById("modalFeedback");
+  const modalQuickSend = document.getElementById("modalQuickSend");
+  const modalMailtoLink = document.getElementById("modalMailtoLink");
+  const modalWaLink = document.getElementById("modalWaLink");
   const tabs = Array.from(document.querySelectorAll(".modal-tab"));
   const panels = {
     logistics: document.getElementById("panelLogistics"),
@@ -971,6 +990,7 @@
 
   function selectTab(tabKey) {
     modalFeedback.textContent = "";
+    modalQuickSend.hidden = true;
     tabs.forEach((btn) => {
       const active = btn.dataset.tab === tabKey;
       btn.classList.toggle("is-active", active);
@@ -1016,11 +1036,23 @@
     }
   });
 
-  Object.values(panels).forEach((form) => {
+  Object.entries(panels).forEach(([key, form]) => {
     form.addEventListener("submit", (e) => {
       e.preventDefault();
+      const lines = [`ARNIA Inquiry (${key.toUpperCase()})`];
+      form.querySelectorAll("input, select, textarea").forEach((field) => {
+        const val = field.value.trim();
+        if (!val) return;
+        const labelEl = form.querySelector(`label[for="${field.id}"]`);
+        const label = labelEl ? labelEl.textContent.trim() : field.id;
+        lines.push(`${label}: ${val}`);
+      });
+      const bodyText = lines.join("\n");
+      const subject = `ARNIA ${key.charAt(0).toUpperCase() + key.slice(1)} Inquiry`;
+      modalMailtoLink.href = `mailto:arnia.globaltl@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(bodyText)}`;
+      modalWaLink.href = `https://wa.me/989151294118?text=${encodeURIComponent(bodyText)}`;
       modalFeedback.textContent = I18N[currentLang]["modal.success"];
-      form.reset();
+      modalQuickSend.hidden = false;
     });
   });
 
