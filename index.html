@@ -9,7 +9,7 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Montserrat:wght@500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
@@ -40,13 +40,24 @@
       </nav>
 
       <div class="navbar__actions">
-        <button type="button" class="lang-toggle" id="langToggle" aria-label="Switch language between English and Persian">
-          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-            <circle cx="12" cy="12" r="9"/>
-            <path d="M3.6 9h16.8M3.6 15h16.8M12 3a14.5 14.5 0 0 0 0 18M12 3a14.5 14.5 0 0 1 0 18"/>
-          </svg>
-          <span id="langToggleLabel">فارسی</span>
-        </button>
+        <div class="lang-menu" id="langMenu">
+          <button type="button" class="lang-toggle" id="langToggle" aria-label="Select language" aria-haspopup="listbox" aria-expanded="false">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <circle cx="12" cy="12" r="9"/>
+              <path d="M3.6 9h16.8M3.6 15h16.8M12 3a14.5 14.5 0 0 0 0 18M12 3a14.5 14.5 0 0 1 0 18"/>
+            </svg>
+            <span id="langToggleLabel">EN</span>
+            <svg class="icon icon--chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+              <path d="m6 9 6 6 6-6"/>
+            </svg>
+          </button>
+          <div class="lang-dropdown" id="langDropdown" role="listbox" hidden>
+            <button type="button" class="lang-option" data-lang="en" role="option"><span>EN</span><small>English</small></button>
+            <button type="button" class="lang-option" data-lang="fa" role="option"><span>FA</span><small>فارسی</small></button>
+            <button type="button" class="lang-option" data-lang="tr" role="option"><span>TR</span><small>Türkçe</small></button>
+            <button type="button" class="lang-option" data-lang="ar" role="option"><span>AR</span><small>العربية</small></button>
+          </div>
+        </div>
 
         <button type="button" class="btn btn--primary btn--sm" data-open-modal="logistics">
           <span data-i18n="nav.cta">Request an Inquiry</span>
@@ -610,33 +621,68 @@
               <path class="route-arc route-arc--3" d="M444 146 Q320 265 206 244" stroke="url(#arcGold)" stroke-width="1.9" stroke-linecap="round"/>
 
               <!-- Origin Hub: Dogharoun / Iran-Afghanistan -->
-              <g class="map-hub map-hub--origin" data-hub-en="Dogharoun Gateway (Iran ↔ Afghanistan) — Regional Origin" data-hub-fa="مرز دوغارون (ایران ↔ افغانستان) — نقطه مبدأ منطقه‌ای" tabindex="0">
+              <g class="map-hub map-hub--origin"
+                 data-hub-en="Dogharoun Gateway (Iran ↔ Afghanistan) — Regional Origin"
+                 data-hub-fa="مرز دوغارون (ایران ↔ افغانستان) — نقطه مبدأ منطقه‌ای"
+                 data-hub-tr="Doğarun Sınır Kapısı (İran ↔ Afganistan) — Bölgesel Çıkış Noktası"
+                 data-hub-ar="معبر دوغارون (إيران ↔ أفغانستان) — نقطة المنشأ الإقليمية"
+                 tabindex="0">
                 <circle class="map-hub__ring" cx="444" cy="146" r="18"/>
                 <circle class="map-hub__dot map-hub__dot--origin" cx="444" cy="146" r="7"/>
               </g>
 
               <!-- Destination Hubs -->
-              <g class="map-hub" data-hub-en="California, USA — North America Destination" data-hub-fa="کالیفرنیا، آمریکا — مقصد آمریکای شمالی" tabindex="0">
+              <g class="map-hub"
+                 data-hub-en="California, USA — North America Destination"
+                 data-hub-fa="کالیفرنیا، آمریکا — مقصد آمریکای شمالی"
+                 data-hub-tr="Kaliforniya, ABD — Kuzey Amerika Varış Noktası"
+                 data-hub-ar="كاليفورنيا، الولايات المتحدة — وجهة أمريكا الشمالية"
+                 tabindex="0">
                 <circle class="map-hub__ring" cx="94" cy="128" r="13"/>
                 <circle class="map-hub__dot" cx="94" cy="128" r="5"/>
               </g>
-              <g class="map-hub" data-hub-en="Canada — North America Corridor" data-hub-fa="کانادا — کریدور آمریکای شمالی" tabindex="0">
+              <g class="map-hub"
+                 data-hub-en="Canada — North America Corridor"
+                 data-hub-fa="کانادا — کریدور آمریکای شمالی"
+                 data-hub-tr="Kanada — Kuzey Amerika Koridoru"
+                 data-hub-ar="كندا — ممر أمريكا الشمالية"
+                 tabindex="0">
                 <circle class="map-hub__ring" cx="136" cy="86" r="13"/>
                 <circle class="map-hub__dot" cx="136" cy="86" r="5"/>
               </g>
-              <g class="map-hub" data-hub-en="South America — Global Maritime Connection" data-hub-fa="آمریکای جنوبی — اتصال دریایی بین‌المللی" tabindex="0">
+              <g class="map-hub"
+                 data-hub-en="South America — Global Maritime Connection"
+                 data-hub-fa="آمریکای جنوبی — اتصال دریایی بین‌المللی"
+                 data-hub-tr="Güney Amerika — Küresel Deniz Bağlantısı"
+                 data-hub-ar="أمريكا الجنوبية — ربط بحري دولي"
+                 tabindex="0">
                 <circle class="map-hub__ring" cx="206" cy="244" r="13"/>
                 <circle class="map-hub__dot" cx="206" cy="244" r="5"/>
               </g>
-              <g class="map-hub" data-hub-en="Europe — Rotterdam &amp; Hamburg Gateways" data-hub-fa="اروپا — دروازه‌های روتردام و هامبورگ" tabindex="0">
+              <g class="map-hub"
+                 data-hub-en="Europe — Rotterdam &amp; Hamburg Gateways"
+                 data-hub-fa="اروپا — دروازه‌های روتردام و هامبورگ"
+                 data-hub-tr="Avrupa — Rotterdam ve Hamburg Kapıları"
+                 data-hub-ar="أوروبا — بوابات روتردام وهامبورغ"
+                 tabindex="0">
                 <circle class="map-hub__ring" cx="338" cy="106" r="13"/>
                 <circle class="map-hub__dot" cx="338" cy="106" r="5"/>
               </g>
-              <g class="map-hub" data-hub-en="East Asia — Major Commercial Ports" data-hub-fa="شرق آسیا — بنادر کلیدی تجاری" tabindex="0">
+              <g class="map-hub"
+                 data-hub-en="East Asia — Major Commercial Ports"
+                 data-hub-fa="شرق آسیا — بنادر کلیدی تجاری"
+                 data-hub-tr="Doğu Asya — Başlıca Ticari Limanlar"
+                 data-hub-ar="شرق آسيا — الموانئ التجارية الرئيسية"
+                 tabindex="0">
                 <circle class="map-hub__ring" cx="564" cy="152" r="13"/>
                 <circle class="map-hub__dot" cx="564" cy="152" r="5"/>
               </g>
-              <g class="map-hub" data-hub-en="Sydney, Australia — Oceania Destination" data-hub-fa="سیدنی، استرالیا — مقصد اقیانوسیه" tabindex="0">
+              <g class="map-hub"
+                 data-hub-en="Sydney, Australia — Oceania Destination"
+                 data-hub-fa="سیدنی، استرالیا — مقصد اقیانوسیه"
+                 data-hub-tr="Sidney, Avustralya — Okyanusya Varış Noktası"
+                 data-hub-ar="سيدني، أستراليا — وجهة أوقيانوسيا"
+                 tabindex="0">
                 <circle class="map-hub__ring" cx="612" cy="302" r="13"/>
                 <circle class="map-hub__dot" cx="612" cy="302" r="5"/>
               </g>
@@ -782,7 +828,7 @@
             </span>
           </div>
           <p class="footer__slogan" data-i18n="footer.slogan">Rooted in Heritage, Driven by Global Vision.</p>
-          <p class="footer__langs" data-i18n="footer.langs">Languages: English • فارسی (Türkçe &amp; العربية planned)</p>
+          <p class="footer__langs" data-i18n="footer.langs">Languages: English • فارسی • Türkçe • العربية</p>
         </div>
 
         <div class="footer__col">

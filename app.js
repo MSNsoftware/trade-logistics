@@ -156,7 +156,7 @@
       "cta.btnTrade": "Trade & Product Inquiry",
       "cta.btnPartner": "General Partnership",
       "footer.slogan": "Rooted in Heritage, Driven by Global Vision.",
-      "footer.langs": "Languages: English • فارسی (Türkçe & العربية planned)",
+      "footer.langs": "Languages: English • فارسی • Türkçe • العربية",
       "footer.explore": "Explore",
       "footer.focus": "Our Focus",
       "footer.disclaimer": "ARNIA is a brand focused on international trade and logistics-related services. Specific services are provided directly or coordinated through relevant professional partners, depending on the nature of each project and applicable regulations.",
@@ -343,7 +343,7 @@
       "cta.btnTrade": "درخواست تجارت و خشکبار",
       "cta.btnPartner": "همکاری و شراکت تجاری",
       "footer.slogan": "ریشه‌دار در اصالت، پیشرو با نگاه جهانی.",
-      "footer.langs": "زبان‌ها: English • فارسی (نسخه ترکی و عربی در فاز بعدی)",
+      "footer.langs": "زبان‌ها: English • فارسی • Türkçe • العربية",
       "footer.explore": "دسترسی سریع",
       "footer.focus": "حوزه‌های تمرکز",
       "footer.disclaimer": "آرنیا (ARNIA) برندی فعال در حوزه تجارت بین‌الملل و خدمات مرتبط با لجستیک است. خدمات مشخص به‌صورت مستقیم یا با هماهنگی همکاران حرفه‌ای مرتبط و مطابق با مقررات هر پروژه ارائه می‌شوند.",
@@ -373,14 +373,406 @@
       "form.specs": "مشخصات فنی و بسته‌بندی",
       "form.country": "کشور",
       "form.proposal": "شرح زمینه همکاری و پیام شما"
+    },
+    tr: {
+      "meta.title": "ARNIA | Küresel Ticaret ve Lojistik — Başlangıçtan Varışa",
+      "brand.name": "ARNIA",
+      "brand.sub": "KÜRESEL TİCARET VE LOJİSTİK",
+      "nav.about": "Hakkımızda",
+      "nav.services": "Hizmetlerimiz",
+      "nav.journey": "Nasıl Çalışırız",
+      "nav.network": "Küresel Ağımız",
+      "nav.trade": "Ticaret ve Ürünler",
+      "nav.insights": "İçgörüler",
+      "nav.contact": "İletişim",
+      "nav.cta": "Teklif / Bilgi İste",
+      "hero.badge": "ARNIA • KÖKLÜ MİRAS, KÜRESEL VİZYON",
+      "hero.titleLine1": "Başlangıçtan Varış Noktasına.",
+      "hero.titleLine2": "Tek Noktadan Tam Lojistik Çözümü.",
+      "hero.desc": "ARNIA, uçtan uca uluslararası lojistik, transit çözümleri, gümrük süreçleri desteği ve tarım ürünleri ticareti sunar. Afganistan'dan Kaliforniya'ya, Sidney'e, Avrupa'ya veya Asya'ya kadar tüm taşıma sürecini tek bir güvenilir iletişim noktasıyla yönetiyoruz.",
+      "hero.ctaPrimary": "Talep Oluştur",
+      "hero.ctaSecondary": "Hizmetlerimizi İncele",
+      "metrics.yearsUnit": "Yıl",
+      "metrics.experience": "Aile Sektör Deneyimi",
+      "metrics.endToEndVal": "Uçtan Uca",
+      "metrics.endToEndLbl": "Tüm Süreç Sorumluluğu",
+      "metrics.contactVal": "Tek Nokta",
+      "metrics.contactLbl": "Sınırlar Ötesi Kesintisiz İletişim",
+      "about.eyebrow": "ARNIA HAKKINDA",
+      "about.titlePart1": "Mirastan Gelen Güç.",
+      "about.titlePart2": "Küresel Ticarete Odaklı Vizyon.",
+      "about.p1": "ARNIA, uluslararası taşımacılık, transit operasyonları, gümrükle ilgili süreçler ve sınır ötesi ticaret alanında yirmi yılı aşkın aile deneyimine dayanan İran kökenli bir küresel ticaret ve lojistik markasıdır.",
+      "about.p2": "Müşterilerimizin birbirinden kopuk taşıma aşamalarını tek başına yönetmek zorunda kalmaması gerektiğine inanıyoruz. Çıkış hazırlıklarından nihai varış teslimatına kadar ARNIA tüm sevkiyat yolculuğunu şeffaflık ve sorumlulukla yönetir.",
+      "about.missionTitle": "Misyonumuz",
+      "about.missionDesc": "Deneyim, sorumluluk ve açık iletişimle güvenilir uçtan uca uluslararası taşımacılık çözümleri sunmak ve küresel ticareti kolaylaştırmak.",
+      "about.visionTitle": "Vizyonumuz",
+      "about.visionDesc": "Bölgesel çıkış noktalarını küresel pazarlara bağlayan güvenilir bir uluslararası ticaret ve lojistik grubuna dönüşmek.",
+      "values.eyebrow": "TEMEL DEĞERLERİMİZ",
+      "values.title": "Tek Yolculuk. Tam Sorumluluk.",
+      "values.v1.title": "Sorumluluk",
+      "values.v1.desc": "Yükün çıkış noktasından nihai varış noktasına kadar tüm taşıma sürecini yönetmek.",
+      "values.v2.title": "Güvenilirlik",
+      "values.v2.desc": "Tutarlı operasyon, düzenli bilgilendirme ve güvenilir ticari takip.",
+      "values.v3.title": "20+ Yıllık Deneyim",
+      "values.v3.desc": "Bölgesel ve uluslararası koridorlarda yirmi yılı aşkın aile tecrübesine dayalı pratik bilgi.",
+      "values.v4.title": "Şeffaflık",
+      "values.v4.desc": "Gerçekçi beklentiler, dürüst rota değerlendirmesi ve mevzuata tam uyum.",
+      "values.v5.title": "Küresel Bakış",
+      "values.v5.desc": "İran ve Afganistan'ı Kuzey Amerika, Avrupa, Asya, Avustralya ve Güney Amerika'ya bağlamak.",
+      "services.eyebrow": "HİZMETLERİMİZ VE ÇOK MODLU TAŞIMACILIK",
+      "services.titlePart1": "Çok Modlu Taşımacılık,",
+      "services.titlePart2": "Tek Bir Yolculuk Olarak Yönetilir",
+      "services.hint": "Kapsamı, gümrük desteğini görmek ve rota talebi oluşturmak için herhangi bir taşıma kartına tıklayın.",
+      "modes.flipCta": "Detaylar için çevir",
+      "modes.quoteBtn": "Bu Mod İçin Talep Gönder",
+      "modes.spec.scope": "Kapsam:",
+      "modes.spec.best": "İdeal Yükler:",
+      "modes.spec.customs": "Gümrük Desteği:",
+      "modes.air.title": "Hava Kargo",
+      "modes.air.short": "Zaman açısından kritik ve yüksek değerli uluslararası yükler için öncelikli hava taşımacılığı yönetimi.",
+      "modes.air.badge": "HAVA KARGO ÇÖZÜMLERİ",
+      "modes.air.scope": "Çıkıştan varışa hava taşımacılığı ve son mil teslimat",
+      "modes.air.best": "Acil yükler, ticari numuneler ve yüksek değerli mallar",
+      "modes.air.customs": "Evrak desteği ve havalimanı koordinasyonu",
+      "modes.ocean.title": "Deniz Taşımacılığı",
+      "modes.ocean.short": "Bölgesel limanları küresel varış noktalarına bağlayan uçtan uca konteyner taşımacılığı (FCL & LCL).",
+      "modes.ocean.badge": "FCL / LCL KONTEYNER",
+      "modes.ocean.scope": "Limandan limana ve nihai iç bölge teslimatı",
+      "modes.ocean.best": "Toplu ticaret, tarım ürünleri ve makineler",
+      "modes.ocean.customs": "İhracat, transit ve varış koordinasyonu",
+      "modes.road.title": "Karayolu ve Transit",
+      "modes.road.short": "İran, Afganistan ve çevre koridorlarda sınır ötesi karayolu taşımacılığı ve bölgesel transit.",
+      "modes.road.badge": "BÖLGESEL VE SINIR ÖTESİ",
+      "modes.road.scope": "Kara transiti ve çok modlu liman bağlantısı",
+      "modes.road.best": "İran–Afganistan–Bölgesel kapıdan kapıya yükler",
+      "modes.road.customs": "Sınır geçişi ve transit belge desteği",
+      "modes.rail.title": "Demiryolu Taşımacılığı",
+      "modes.rail.short": "Ağır konteyner yükleri için Avrasya demiryolu koridorlarında dengeli hız ve maliyet avantajı.",
+      "modes.rail.badge": "AVRASYA DEMİRYOLU",
+      "modes.rail.scope": "Karayolu ve deniz ile entegre intermodal raylı transit",
+      "modes.rail.best": "Ağır sanayi ve konteynerli sevkiyatlar",
+      "modes.rail.customs": "Demiryolu transit prosedürleri ve belge desteği",
+      "pillars.p1.title": "Uçtan Uca Uluslararası Lojistik",
+      "pillars.p1.desc": "Tek bir iletişim noktasıyla çıkış yüklemesinden nihai uluslararası varışa kadar eksiksiz yönetim.",
+      "pillars.p2.title": "Uluslararası Transit Çözümleri",
+      "pillars.p2.desc": "İran ve Afganistan'ı ana limanlara, Avrupa, Asya, Amerika ve Avustralya'ya bağlayan sınır ötesi transit.",
+      "pillars.p3.title": "Gümrük Süreçleri Desteği",
+      "pillars.p3.desc": "Geçerli mevzuat ve yetkilendirmelere uygun olarak belge rehberliği ve uzman gümrük koordinasyonu.",
+      "pillars.p4.title": "Uluslararası Ticaret Desteği",
+      "pillars.p4.desc": "Tedarikçiler, ithalatçılar ve distribütörler arasında ticari bağlantı ve tarım ticareti desteği.",
+      "journey.eyebrow": "NASIL ÇALIŞIRIZ • BAŞLANGIÇTAN VARIŞA",
+      "journey.titlePart1": "Tek Sevkiyat.",
+      "journey.titlePart2": "Beş Koordineli Adım.",
+      "journey.subtitle": "ARNIA'nın yükünüzü ilk talepten nihai teslimata kadar nasıl kesintisiz yönettiğini görmek için aşağı kaydırın.",
+      "journey.s1.tag": "Adım 01 • Değerlendirme",
+      "journey.s1.title": "İhtiyaçlarınızı Anlamak",
+      "journey.s1.desc": "Yük detaylarını, kesin çıkış noktasını, nihai varış yerini, takvimi ve yasal gereklilikleri inceliyoruz.",
+      "journey.s2.tag": "Adım 02 • Rota Mimarisi",
+      "journey.s2.title": "Tüm Yolculuğu Planlamak",
+      "journey.s2.desc": "Sadece tek bir sınır geçişini değil, karayolu, deniz, hava veya demiryolunu birleştiren tüm rotayı tasarlıyoruz.",
+      "journey.s3.tag": "Adım 03 • Tam Uygulama",
+      "journey.s3.title": "Taşıma Sürecini Yönetmek",
+      "journey.s3.desc": "Çıkış organizasyonu, transit yönetimi ve gümrük koordinasyonu tek sorumlu ekip tarafından yürütülür.",
+      "journey.s4.tag": "Adım 04 • Takip",
+      "journey.s4.title": "Kesintisiz Sevkiyat Takibi",
+      "journey.s4.desc": "Her transit koridoru, liman ve aktarma noktasında tek muhatap üzerinden şeffaf durum paylaşımı.",
+      "journey.s5.tag": "Adım 05 • Teslimat",
+      "journey.s5.title": "Varış Noktasında Tamamlama",
+      "journey.s5.desc": "Kaliforniya'dan Sidney'e veya Avrupa'ya kadar nihai pazarınızda güvenli teslimat için varış koordinasyonu.",
+      "network.eyebrow": "KÜRESEL AĞIMIZ",
+      "network.titlePart1": "Bölgesel Çıkış Noktalarını",
+      "network.titlePart2": "Küresel Pazarlara Bağlıyoruz",
+      "network.desc": "Stratejik Doğarun–İslam Kale sınır kapısı dâhil İran ve Afganistan'daki köklü bölgesel deneyimimizle ARNIA, izole sınır geçişleri yerine tam uluslararası yolculukları yönetir.",
+      "network.f1.title": "Doğarun–İslam Kale Sınır Kapısı",
+      "network.f1.desc": "Bölgesel transit ve ticarete hizmet eden stratejik İran–Afganistan sınır koridoru.",
+      "network.f2.title": "Kıtalararası Örnek Koridorlar",
+      "network.f2.desc": "Afganistan ve İran → Kaliforniya (ABD), Kanada, Avrupa, Asya, Sidney (Avustralya) ve Güney Amerika.",
+      "network.f3.title": "Rotaya Özel Değerlendirme",
+      "network.f3.desc": "Her rota, yük gereksinimleri, operasyonel fizibilite ve geçerli düzenlemelere göre ayrı değerlendirilir.",
+      "network.mapStatus": "Başlangıçtan Varışa Koridorlar",
+      "network.defaultHub": "Parlayan bir merkeze dokunun veya üzerine gelin",
+      "network.mapNote": "İran ve Afganistan'ı Avrupa, Asya, Kuzey ve Güney Amerika ile Avustralya'ya bağlayan temsili uluslararası koridorlar. Her sevkiyat rotası ayrı değerlendirilir.",
+      "trade.eyebrow": "TİCARET VE ÜRÜNLER",
+      "trade.titlePart1": "Tarım Ticareti ve",
+      "trade.titlePart2": "Seçkin Kuru Meyveler",
+      "trade.hint": "Entegre lojistik bakış açısıyla tedarikçiler, ithalatçılar ve uluslararası alıcıları buluşturuyoruz.",
+      "trade.visualTitle": "Entegre Ticaret + Lojistik Yaklaşımı",
+      "trade.visualDesc": "Ürün özellikleri, menşei, kalibre, ambalaj ve tedarik durumu her talep için ayrı olarak teyit edilir.",
+      "trade.p1.title": "Antep / İran Fıstığı",
+      "trade.p1.desc": "İç ve uluslararası pazarlar için seçkin fıstık çeşitlerinde ticari tedarik fırsatları.",
+      "trade.p2.title": "Kuru Üzüm",
+      "trade.p2.desc": "Alıcı standartlarına uygun seçili kuru üzüm kalitelerinde uluslararası ticaret fırsatları.",
+      "trade.p3.title": "Kuru Meyveler",
+      "trade.p3.desc": "Pazar talebine göre seçkin kuru meyve ürünleri için tedarik ve ticari bağlantılar.",
+      "trade.p4.title": "Diğer Tarım Ürünleri",
+      "trade.p4.desc": "Tedarik imkanlarına ve alıcı taleplerine göre değerlendirilen diğer tarımsal emtialar.",
+      "trade.inquireBtn": "Ürün Talebi Gönder →",
+      "insights.eyebrow": "ARNIA İÇGÖRÜLER VE HABERLER",
+      "insights.titlePart1": "Küresel Ticaret ve Lojistik",
+      "insights.titlePart2": "Üzerine Perspektifler",
+      "insights.disclaimer": "Sınır ötesi ticaret, rotalar ve emtialar hakkında genel bilgilendirme amaçlı içeriklerdir; hukuki veya gümrük danışmanlığı yerine geçmez.",
+      "insights.t1.tag": "Uluslararası Lojistik",
+      "insights.t1.title": "Çok Ülkeli Sevkiyatlarda Uçtan Uca Sorumluluk Neden Önemlidir?",
+      "insights.t1.desc": "Başlangıçtan varışa tek muhatapla yönetimin aktarma risklerini ve transit gecikmelerini nasıl azalttığı.",
+      "insights.t2.tag": "Transit Koridorları",
+      "insights.t2.title": "Afganistan ve İran'ı Küresel Limanlara Bağlayan Bölgesel Kapılar",
+      "insights.t2.desc": "Kara sınır kapılarını deniz ve hava rotalarıyla birleştiren çok modlu geçişlere pratik bakış.",
+      "insights.t3.tag": "Tarımsal Emtialar",
+      "insights.t3.title": "Kuru Meyve Ticaretinde Temel Kalite ve Ambalaj Kriterleri",
+      "insights.t3.desc": "Uluslararası alıcılar için kalibre standartları, ihracat belgeleri ve konteyner koşullarının uyumu.",
+      "cta.eyebrow": "İLETİŞİME GEÇİN",
+      "cta.title": "Tek Bağlantı. Eksiksiz Bir Yolculuk.",
+      "cta.desc": "Başlangıçtan varışa yönetilen bir uluslararası sevkiyat, tarım ürünü tedariki veya ticari ortaklık için uygun talep yolunu seçin.",
+      "cta.email": "E-posta: [Resmi ARNIA E-postası]",
+      "cta.phone": "Telefon / WhatsApp: [Resmi Telefon / WhatsApp]",
+      "cta.location": "Merkez: İran — Küresel Operasyonlar",
+      "cta.btnLogistics": "Lojistik ve Transit Talebi",
+      "cta.btnTrade": "Ticaret ve Ürün Talebi",
+      "cta.btnPartner": "Genel İş Birliği",
+      "footer.slogan": "Köklü Miras, Küresel Vizyon.",
+      "footer.langs": "Diller: English • فارسی • Türkçe • العربية",
+      "footer.explore": "Keşfet",
+      "footer.focus": "Odak Alanlarımız",
+      "footer.disclaimer": "ARNIA, uluslararası ticaret ve lojistikle ilgili hizmetlere odaklanan bir markadır. Belirli hizmetler, her projenin niteliğine ve geçerli mevzuata bağlı olarak doğrudan sunulur veya ilgili profesyonel iş ortaklarıyla koordine edilir.",
+      "footer.copy": "© 2026 ARNIA. Tüm Hakları Saklıdır.",
+      "modal.title": "ARNIA ile Talep Oluşturun",
+      "modal.tabLogistics": "Lojistik",
+      "modal.tabTrade": "Ticaret ve Ürünler",
+      "modal.tabPartner": "İş Birliği",
+      "modal.finalDestNote": "Önemli: Başlangıçtan varışa tüm rotayı değerlendirebilmemiz için lütfen yalnızca ilk transit sınırını değil, nihai varış noktasını belirtin.",
+      "modal.submitLogistics": "Lojistik Talebi Gönder",
+      "modal.submitTrade": "Ticaret Talebi Gönder",
+      "modal.submitPartner": "İş Birliği Talebi Gönder",
+      "modal.success": "Teşekkür ederiz! Talebiniz incelenmek üzere kaydedildi. ARNIA ekibi paylaştığınız iletişim bilgilerinden size dönüş yapacaktır.",
+      "form.name": "Ad Soyad",
+      "form.company": "Şirket Adı",
+      "form.email": "Kurumsal E-posta",
+      "form.phone": "Telefon / WhatsApp",
+      "form.origin": "Yük Çıkış Noktası *",
+      "form.finalDest": "Nihai Varış Noktası *",
+      "form.mode": "Tercih Edilen Taşıma Modu",
+      "form.modeAuto": "Tam Çok Modlu (Önerilen)",
+      "form.weight": "Ağırlık / Hacim",
+      "form.cargo": "Yük Açıklaması ve Notlar",
+      "form.product": "İlgilenilen Ürün",
+      "form.qty": "Gerekli Miktar",
+      "form.destMarket": "Hedef Pazar",
+      "form.specs": "Özellikler ve Ambalaj",
+      "form.country": "Ülke",
+      "form.proposal": "Önerilen İş Birliği ve Mesajınız"
+    },
+    ar: {
+      "meta.title": "آرنيا (ARNIA) | التجارة واللوجستيات الدولية — من المنشأ إلى الوجهة",
+      "brand.name": "آرنيا | ARNIA",
+      "brand.sub": "التجارة واللوجستيات الدولية",
+      "nav.about": "عن آرنيا",
+      "nav.services": "خدماتنا",
+      "nav.journey": "آلية العمل",
+      "nav.network": "شبكتنا العالمية",
+      "nav.trade": "التجارة والمنتجات",
+      "nav.insights": "رؤى ومقالات",
+      "nav.contact": "تواصل معنا",
+      "nav.cta": "تقديم طلب",
+      "hero.badge": "ARNIA • جذور راسخة في الأصالة، ورؤية عالمية طموحة",
+      "hero.titleLine1": "من المنشأ إلى الوجهة النهائية.",
+      "hero.titleLine2": "حل لوجستي دولي متكامل.",
+      "hero.desc": "توفر آرنيا خدمات اللوجستيات الدولية الشاملة، وحلول الترانزيت، ودعم الإجراءات الجمركية، وتجارة المنتجات الزراعية. سواء كانت الشحنة من أفغانستان إلى كاليفورنيا أو سيدني أو أوروبا أو آسيا، ندير الرحلة بالكامل عبر نقطة اتصال واحدة موثوقة.",
+      "hero.ctaPrimary": "تقديم طلب استفسار",
+      "hero.ctaSecondary": "استكشف خدماتنا",
+      "metrics.yearsUnit": "عاماً",
+      "metrics.experience": "خبرة عائلية في القطاع",
+      "metrics.endToEndVal": "شامل بالكامل",
+      "metrics.endToEndLbl": "مسؤولية كاملة من المنشأ للوجهة",
+      "metrics.contactVal": "نقطة واحدة",
+      "metrics.contactLbl": "تواصل موحد عبر الحدود",
+      "about.eyebrow": "عن آرنيا",
+      "about.titlePart1": "مبنية على الخبرة والأصالة.",
+      "about.titlePart2": "موجهة نحو التجارة العالمية.",
+      "about.p1": "آرنيا (ARNIA) علامة تجارية إيرانية الجذور في مجال التجارة الدولية واللوجستيات، تأسست على أكثر من عقدين من الخبرة العائلية في النقل عبر الحدود، وعمليات الترانزيت، والإجراءات الجمركية والتجارة.",
+      "about.p2": "نؤمن بأن العميل لا ينبغي أن يضطر لتنسيق مراحل شحن منفصلة بنفسه. من ترتيبات المنشأ الأولية حتى التسليم في الوجهة النهائية، تتولى آرنيا مسؤولية إدارة رحلة الشحنة بالكامل بوضوح والتزام.",
+      "about.missionTitle": "رسالتنا",
+      "about.missionDesc": "تقديم حلول نقل دولي موثوقة من المنشأ إلى الوجهة وتسهيل التجارة العالمية عبر الخبرة والمسؤولية والتواصل الواضح.",
+      "about.visionTitle": "رؤيتنا",
+      "about.visionDesc": "تطوير آرنيا لتصبح مجموعة دولية رائدة وموثوقة في التجارة واللوجستيات تربط المنشأ الإقليمي بالأسواق العالمية.",
+      "values.eyebrow": "قيمنا الأساسية",
+      "values.title": "رحلة واحدة. مسؤولية كاملة.",
+      "values.v1.title": "المسؤولية",
+      "values.v1.desc": "إدارة عملية النقل بالكامل من نقطة المنشأ حتى الوجهة النهائية.",
+      "values.v2.title": "الموثوقية",
+      "values.v2.desc": "تنفيذ متسق، وتحديثات استباقية، ومتابعة تجارية دقيقة في كل مرحلة.",
+      "values.v3.title": "خبرة تتجاوز 20 عاماً",
+      "values.v3.desc": "معرفة عملية متراكمة من أكثر من عقدين من العمل العائلي في الممرات الإقليمية والدولية.",
+      "values.v4.title": "الشفافية",
+      "values.v4.desc": "توقعات واقعية، وتقييم صادق للمسارات، والتزام تام باللوائح المعمول بها.",
+      "values.v5.title": "رؤية عالمية",
+      "values.v5.desc": "ربط إيران وأفغانستان بأمريكا الشمالية وأوروبا وآسيا وأستراليا وأمريكا الجنوبية.",
+      "services.eyebrow": "خدماتنا ووسائط الشحن المتعددة",
+      "services.titlePart1": "شحن متعدد الوسائط،",
+      "services.titlePart2": "يُدار كرحلة واحدة متكاملة",
+      "services.hint": "انقر على أي بطاقة شحن لقلبها والاطلاع على النطاق والدعم الجمركي وتقديم طلب مسار.",
+      "modes.flipCta": "اقلب للتفاصيل",
+      "modes.quoteBtn": "استفسر عن هذا المسار",
+      "modes.spec.scope": "النطاق:",
+      "modes.spec.best": "الأمثل لـ:",
+      "modes.spec.customs": "الدعم الجمركي:",
+      "modes.air.title": "الشحن الجوي",
+      "modes.air.short": "إدارة الشحن الجوي السريع للبضائع العاجلة والعينات التجارية والشحنات عالية القيمة دولياً.",
+      "modes.air.badge": "حلول الشحن الجوي",
+      "modes.air.scope": "نقل جوي من المنشأ إلى الوجهة والتسليم النهائي",
+      "modes.air.best": "الشحنات العاجلة والحساسة وعالية القيمة",
+      "modes.air.customs": "دعم المستندات والتنسيق في المطارات",
+      "modes.ocean.title": "الشحن البحري",
+      "modes.ocean.short": "شحن حاويات متكامل (FCL و LCL) يربط الموانئ الإقليمية بالوجهات العالمية.",
+      "modes.ocean.badge": "حاويات FCL / LCL",
+      "modes.ocean.scope": "من الميناء إلى الميناء مع التوصيل الداخلي للوجهة",
+      "modes.ocean.best": "التجارة بالجملة، المنتجات الزراعية والمعدات",
+      "modes.ocean.customs": "تنسيق الصادرات والترانزيت وإجراءات الوجهة",
+      "modes.road.title": "الشحن البري والترانزيت",
+      "modes.road.short": "نقل بري عابر للحدود وترانزيت إقليمي عبر إيران وأفغانستان والممرات المجاورة.",
+      "modes.road.badge": "الترانزيت البري الإقليمي",
+      "modes.road.scope": "الترانزيت البري والربط بالموانئ البحرية",
+      "modes.road.best": "شحنات إيران–أفغانستان والتوصيل الإقليمي",
+      "modes.road.customs": "دعم العبور الحدودي ومستندات الترانزيت",
+      "modes.rail.title": "الشحن بالسكك الحديدية",
+      "modes.rail.short": "توازن مثالي بين السرعة والتكلفة عبر ممرات السكك الحديدية الأوراسية للحاويات الثقيلة.",
+      "modes.rail.badge": "ممرات أوراسيا الحديدية",
+      "modes.rail.scope": "ترانزيت بالسكك الحديدية مدمج مع النقل البري والبحري",
+      "modes.rail.best": "الشحنات الصناعية الثقيلة والحاويات",
+      "modes.rail.customs": "دعم إجراءات ومستندات الترانزيت الحديدي",
+      "pillars.p1.title": "لوجستيات دولية من المنشأ للوجهة",
+      "pillars.p1.desc": "إدارة كاملة للشحنة من التحميل في المنشأ حتى الوجهة الدولية النهائية عبر نقطة اتصال واحدة.",
+      "pillars.p2.title": "حلول الترانزيت الدولي",
+      "pillars.p2.desc": "ترانزيت عابر للحدود يربط إيران وأفغانستان بالموانئ الكبرى وأوروبا وآسيا وأمريكا وأستراليا.",
+      "pillars.p3.title": "دعم الإجراءات الجمركية",
+      "pillars.p3.desc": "إرشاد وثائقي وتنسيق مع مختصين مؤهلين في الجمارك وفقاً للوائح والتراخيص المعمول بها.",
+      "pillars.p4.title": "دعم التجارة الدولية",
+      "pillars.p4.desc": "تسهيل الروابط التجارية بين الموردين والمستوردين والموزعين بالتكامل مع التجارة الزراعية.",
+      "journey.eyebrow": "آلية العمل • من المنشأ إلى الوجهة",
+      "journey.titlePart1": "شحنة واحدة.",
+      "journey.titlePart2": "خمس خطوات مترابطة.",
+      "journey.subtitle": "مرّر لأسفل لتتابع كيف تدير آرنيا شحنتك باستمرار من الطلب الأول حتى التسليم النهائي.",
+      "journey.s1.tag": "الخطوة 01 • التقييم",
+      "journey.s1.title": "فهم متطلبات شحنتك بدقة",
+      "journey.s1.desc": "مراجعة تفاصيل البضاعة والمنشأ الدقيق والوجهة النهائية والجدول الزمني والمتطلبات التنظيمية.",
+      "journey.s2.tag": "الخطوة 02 • تخطيط المسار",
+      "journey.s2.title": "تصميم الرحلة الكاملة",
+      "journey.s2.desc": "تحديد أفضل مسار متعدد الوسائط—براً وبحراً وجواً أو عبر السكك—للرحلة بأكملها وليس لمعبر واحد فقط.",
+      "journey.s3.tag": "الخطوة 03 • التنفيذ المتكامل",
+      "journey.s3.title": "إدارة عملية النقل بالكامل",
+      "journey.s3.desc": "تنفيذ ترتيبات المنشأ وإدارة الترانزيت والتنسيق الجمركي تحت إشراف فريق واحد مسؤول.",
+      "journey.s4.tag": "الخطوة 04 • المتابعة",
+      "journey.s4.title": "متابعة مستمرة لحالة الشحنة",
+      "journey.s4.desc": "تواصل واضح حول حالة الشحنة في كل ممر وميناء ونقطة عبور عبر جهة اتصال موحدة.",
+      "journey.s5.tag": "الخطوة 05 • التسليم النهائي",
+      "journey.s5.title": "إتمام الوصول في السوق المستهدف",
+      "journey.s5.desc": "إدارة ترتيبات جانب الوجهة لإتمام التسليم بأمان في سوقك النهائي—من كاليفورنيا إلى سيدني أو أوروبا.",
+      "network.eyebrow": "شبكتنا العالمية",
+      "network.titlePart1": "ربط المنشأ الإقليمي",
+      "network.titlePart2": "بالوجهات العالمية",
+      "network.desc": "بخبرة إقليمية عميقة في إيران وأفغانستان—بما في ذلك معبر دوغارون–إسلام قلعة الاستراتيجي—تدير آرنيا رحلات دولية كاملة بدلاً من مراحل حدودية منفصلة.",
+      "network.f1.title": "معبر دوغارون – إسلام قلعة",
+      "network.f1.desc": "بوابة حدودية استراتيجية بين إيران وأفغانستان تخدم الترانزيت والتجارة الإقليمية.",
+      "network.f2.title": "أمثلة على الممرات العابرة للقارات",
+      "network.f2.desc": "أفغانستان وإيران ← كاليفورنيا (أمريكا)، كندا، أوروبا، آسيا، سيدني (أستراليا)، وأمريكا الجنوبية.",
+      "network.f3.title": "تقييم مخصص لكل مسار",
+      "network.f3.desc": "يتم تقييم كل مسار بشكل فردي وفقاً لطبيعة البضاعة والجدوى التشغيلية والأنظمة المعمول بها.",
+      "network.mapStatus": "ممرات من المنشأ إلى الوجهة",
+      "network.defaultHub": "مرّر المؤشر أو اضغط على إحدى النقاط المضيئة",
+      "network.mapNote": "ممرات دولية توضيحية تربط إيران وأفغانستان بأوروبا وآسيا وأمريكا الشمالية والجنوبية وأستراليا. يُقيّم كل مسار شحن على حدة.",
+      "trade.eyebrow": "التجارة والمنتجات",
+      "trade.titlePart1": "التجارة الزراعية و",
+      "trade.titlePart2": "الفواكه المجففة المختارة",
+      "trade.hint": "ربط الموردين والمستوردين والمشترين الدوليين مع تقييم لوجستي متكامل.",
+      "trade.visualTitle": "تكامل التجارة مع الخبرة اللوجستية",
+      "trade.visualDesc": "يتم تأكيد مواصفات المنتج والمنشأ والدرجة والتعبئة والتوفر بشكل فردي لكل طلب.",
+      "trade.p1.title": "الفستق",
+      "trade.p1.desc": "فرص تجارية في أصناف مختارة من الفستق للأسواق المحلية والدولية.",
+      "trade.p2.title": "الزبيب",
+      "trade.p2.desc": "فرص تجارة دولية لدرجات متنوعة من الزبيب وفقاً لمواصفات المشترين.",
+      "trade.p3.title": "الفواكه المجففة",
+      "trade.p3.desc": "توريد وروابط تجارية لمجموعة مختارة من الفواكه المجففة حسب طلب السوق.",
+      "trade.p4.title": "منتجات زراعية أخرى",
+      "trade.p4.desc": "تقييم طلبات السلع الزراعية الإضافية بناءً على إمكانية التوريد ومتطلبات المشتري.",
+      "trade.inquireBtn": "تقديم طلب منتج ←",
+      "insights.eyebrow": "رؤى وأخبار آرنيا",
+      "insights.titlePart1": "رؤى متخصصة حول",
+      "insights.titlePart2": "التجارة واللوجستيات العالمية",
+      "insights.disclaimer": "محتوى معرفي عام حول التجارة العابرة للحدود والمسارات والسلع الزراعية، ولا يُعد استشارة قانونية أو جمركية.",
+      "insights.t1.tag": "اللوجستيات الدولية",
+      "insights.t1.title": "لماذا تُعد المسؤولية الشاملة حاسمة في الشحنات متعددة الدول؟",
+      "insights.t1.desc": "كيف تقلل الإدارة الموحدة من المنشأ للوجهة عبر جهة اتصال واحدة من التأخير وعقبات التسليم.",
+      "insights.t2.tag": "ممرات الترانزيت",
+      "insights.t2.title": "البوابات الإقليمية التي تربط أفغانستان وإيران بالموانئ العالمية",
+      "insights.t2.desc": "نظرة عملية على التحول متعدد الوسائط بين المعابر البرية والمسارات البحرية والجوية.",
+      "insights.t3.tag": "السلع الزراعية",
+      "insights.t3.title": "اعتبارات الجودة والتعبئة الأساسية في تجارة الفواكه المجففة",
+      "insights.t3.desc": "مواءمة معايير الفرز ومستندات التصدير وظروف الحاويات للمشترين الدوليين.",
+      "cta.eyebrow": "لنبدأ التعاون",
+      "cta.title": "اتصال واحد. رحلة مكتملة.",
+      "cta.desc": "سواء كنت بحاجة إلى إدارة شحنة دولية من المنشأ إلى الوجهة، أو توريد منتجات زراعية، أو شراكة تجارية، اختر مسار الطلب المناسب أدناه.",
+      "cta.email": "البريد الإلكتروني: [البريد الرسمي لآرنيا]",
+      "cta.phone": "الهاتف / واتساب: [الرقم التجاري الرسمي]",
+      "cta.location": "المقر: إيران — عمليات دولية",
+      "cta.btnLogistics": "طلب شحن وترانزيت",
+      "cta.btnTrade": "طلب تجارة ومنتجات",
+      "cta.btnPartner": "شراكة وتعاون عام",
+      "footer.slogan": "جذور راسخة في الأصالة، ورؤية عالمية طموحة.",
+      "footer.langs": "اللغات: English • فارسی • Türkçe • العربية",
+      "footer.explore": "استكشف",
+      "footer.focus": "مجالات تركيزنا",
+      "footer.disclaimer": "آرنيا (ARNIA) علامة تجارية تركز على التجارة الدولية والخدمات اللوجستية. تُقدّم الخدمات المحددة مباشرة أو بالتنسيق مع شركاء مهنيين مؤهلين وفقاً لطبيعة كل مشروع واللوائح المعمول بها.",
+      "footer.copy": "© 2026 آرنيا (ARNIA). جميع الحقوق محفوظة.",
+      "modal.title": "تقديم طلب إلى آرنيا (ARNIA)",
+      "modal.tabLogistics": "اللوجستيات",
+      "modal.tabTrade": "التجارة والمنتجات",
+      "modal.tabPartner": "الشراكات",
+      "modal.finalDestNote": "ملاحظة هامة: يرجى تحديد الوجهة النهائية—وليس أول معبر ترانزيت فقط—حتى نتمكن من تقييم مسار النقل بالكامل من المنشأ إلى الوجهة.",
+      "modal.submitLogistics": "إرسال طلب اللوجستيات",
+      "modal.submitTrade": "إرسال طلب التجارة",
+      "modal.submitPartner": "إرسال طلب الشراكة",
+      "modal.success": "شكراً لك! تم تسجيل طلبك للمراجعة، وسيتواصل معك فريق آرنيا عبر بيانات الاتصال المقدمة.",
+      "form.name": "الاسم الكامل",
+      "form.company": "اسم الشركة / المؤسسة",
+      "form.email": "البريد الإلكتروني التجاري",
+      "form.phone": "الهاتف / واتساب",
+      "form.origin": "منشأ الشحنة *",
+      "form.finalDest": "الوجهة النهائية *",
+      "form.mode": "وسيلة النقل المفضلة",
+      "form.modeAuto": "متعدد الوسائط الشامل (موصى به)",
+      "form.weight": "الوزن / الحجم التقريبي",
+      "form.cargo": "وصف البضاعة وملاحظات إضافية",
+      "form.product": "المنتج المطلوب",
+      "form.qty": "الكمية المطلوبة",
+      "form.destMarket": "السوق / الدولة المستهدفة",
+      "form.specs": "المواصفات والتعبئة",
+      "form.country": "الدولة",
+      "form.proposal": "التعاون المقترح ورسالتك"
     }
   };
 
-  let currentLang = localStorage.getItem("arnia_lang") || "en";
+  const LANG_META = {
+    en: { dir: "ltr", code: "EN" },
+    fa: { dir: "rtl", code: "FA" },
+    tr: { dir: "ltr", code: "TR" },
+    ar: { dir: "rtl", code: "AR" }
+  };
+
+  const PLACEHOLDERS = {
+    en: { logOrigin: "e.g. Herat / Tehran", logDest: "e.g. California / Sydney", logWeight: "e.g. 12 Tons / 20ft FCL", trQty: "e.g. 5 Metric Tons", trMarket: "e.g. Germany / UAE / USA" },
+    fa: { logOrigin: "مثلاً هرات / تهران", logDest: "مثلاً کالیفرنیا / سیدنی", logWeight: "مثلاً ۱۲ تن / کانتینر ۲۰ فوت", trQty: "مثلاً ۵ تن", trMarket: "مثلاً آلمان / امارات / آمریکا" },
+    tr: { logOrigin: "örn. Herat / Tahran", logDest: "örn. Kaliforniya / Sidney", logWeight: "örn. 12 Ton / 20ft FCL", trQty: "örn. 5 Ton", trMarket: "örn. Almanya / BAE / ABD" },
+    ar: { logOrigin: "مثال: هرات / طهران", logDest: "مثال: كاليفورنيا / سيدني", logWeight: "مثال: 12 طن / حاوية 20 قدم", trQty: "مثال: 5 أطنان", trMarket: "مثال: ألمانيا / الإمارات / أمريكا" }
+  };
+
+  const urlLang = new URLSearchParams(window.location.search).get("lang");
+  const savedLang = localStorage.getItem("arnia_lang");
+  let currentLang = LANG_META[urlLang] ? urlLang : (LANG_META[savedLang] ? savedLang : "en");
 
   const html = document.documentElement;
   const langToggle = document.getElementById("langToggle");
   const langToggleLabel = document.getElementById("langToggleLabel");
+  const langDropdown = document.getElementById("langDropdown");
+  const langOptions = Array.from(document.querySelectorAll(".lang-option"));
   const scrollProgressBar = document.getElementById("scrollProgressBar");
   const navbar = document.getElementById("navbar");
   const heroParallax = document.getElementById("heroParallax");
@@ -389,12 +781,24 @@
   const timelineSteps = Array.from(document.querySelectorAll(".timeline__step"));
   const activeHubLabel = document.getElementById("activeHubLabel");
 
+  function closeLangMenu() {
+    langDropdown.hidden = true;
+    langToggle.setAttribute("aria-expanded", "false");
+  }
+
   function applyLanguage(lang) {
+    if (!I18N[lang]) return;
     currentLang = lang;
     localStorage.setItem("arnia_lang", lang);
     html.lang = lang;
-    html.dir = lang === "fa" ? "rtl" : "ltr";
-    langToggleLabel.textContent = lang === "fa" ? "EN" : "فارسی";
+    html.dir = LANG_META[lang].dir;
+    langToggleLabel.textContent = LANG_META[lang].code;
+
+    langOptions.forEach((opt) => {
+      const active = opt.dataset.lang === lang;
+      opt.classList.toggle("is-active", active);
+      opt.setAttribute("aria-selected", String(active));
+    });
 
     const dict = I18N[lang];
     document.querySelectorAll("[data-i18n]").forEach((el) => {
@@ -403,11 +807,30 @@
         el.textContent = dict[key];
       }
     });
+
+    const ph = PLACEHOLDERS[lang];
+    Object.entries(ph).forEach(([id, text]) => {
+      const input = document.getElementById(id);
+      if (input) input.placeholder = text;
+    });
+
     document.title = dict["meta.title"];
+    closeLangMenu();
   }
 
-  langToggle.addEventListener("click", () => {
-    applyLanguage(currentLang === "en" ? "fa" : "en");
+  langToggle.addEventListener("click", (e) => {
+    e.stopPropagation();
+    const isOpen = !langDropdown.hidden;
+    langDropdown.hidden = isOpen;
+    langToggle.setAttribute("aria-expanded", String(!isOpen));
+  });
+
+  langOptions.forEach((opt) => {
+    opt.addEventListener("click", () => applyLanguage(opt.dataset.lang));
+  });
+
+  document.addEventListener("click", (e) => {
+    if (!e.target.closest("#langMenu")) closeLangMenu();
   });
 
   // Mobile Menu
@@ -444,7 +867,8 @@
   // Interactive Global Corridors Map Hubs
   document.querySelectorAll(".map-hub").forEach((hub) => {
     const showHub = () => {
-      activeHubLabel.textContent = currentLang === "fa" ? hub.dataset.hubFa : hub.dataset.hubEn;
+      const key = "hub" + currentLang.charAt(0).toUpperCase() + currentLang.slice(1);
+      activeHubLabel.textContent = hub.dataset[key] || hub.dataset.hubEn;
     };
     hub.addEventListener("mouseenter", showHub);
     hub.addEventListener("focus", showHub);
@@ -586,7 +1010,10 @@
     if (e.target === modalBackdrop) closeModal();
   });
   window.addEventListener("keydown", (e) => {
-    if (e.key === "Escape" && !modalBackdrop.hidden) closeModal();
+    if (e.key === "Escape") {
+      if (!langDropdown.hidden) closeLangMenu();
+      if (!modalBackdrop.hidden) closeModal();
+    }
   });
 
   Object.values(panels).forEach((form) => {

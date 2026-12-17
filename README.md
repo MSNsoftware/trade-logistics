@@ -2,7 +2,9 @@
 
 **Rooted in Heritage, Driven by Global Vision.**
 
-Bilingual (**English LTR** + **Persian RTL**) single-page corporate showcase for **ARNIA Global Trade & Logistics**, highlighting end-to-end origin-to-destination international logistics, transit corridors (including the Dogharoun–Islam Qala gateway), customs-related support, and agricultural / dried fruits trade.
+Multilingual (**English LTR**, **Persian RTL**, **Turkish LTR**, **Arabic RTL**) single-page corporate showcase for **ARNIA Global Trade & Logistics**, highlighting end-to-end origin-to-destination international logistics, transit corridors (including the Dogharoun–Islam Qala gateway), customs-related support, and agricultural / dried fruits trade.
+
+Supports direct language links via `?lang=en`, `?lang=fa`, `?lang=tr`, or `?lang=ar`.
 
 ## Highlights
 - **Official Brand Palette:** Deep Navy (`#0B2D5B`), Heritage Gold (`#D4AF37`), Ivory (`#F2EEE5`), Charcoal (`#2E2E2E`)
