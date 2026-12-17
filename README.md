@@ -1,18 +1,14 @@
-# Trade & Logistics Landing Page
+# ARNIA — Global Trade & Logistics
 
-Single-page, bilingual (**Persian RTL** + **English LTR**) static landing page for international trade, customs clearance, and 4-mode logistics (**Air, Ocean, Road, Rail**). Ready for instant deployment on **GitHub Pages** (`*.github.io`).
+**Rooted in Heritage, Driven by Global Vision.**
 
-## Features
-- Deep navy & golden-amber palette with zero external JS build step
-- Bilingual FA (RTL) / EN (LTR) instant toggle
-- Scroll-driven effects: top route progress bar, hero parallax, glowing beacons, 3D card tilt + interactive 3D flip cards, scroll-lit shipment timeline, animated KPI counters, interactive global trade corridor map
-- Built-in instant freight quote calculator & shipment tracker modal
+Bilingual (**English LTR** + **Persian RTL**) single-page corporate showcase for **ARNIA Global Trade & Logistics**, highlighting end-to-end origin-to-destination international logistics, transit corridors (including the Dogharoun–Islam Qala gateway), customs-related support, and agricultural / dried fruits trade.
 
-## Deploy to GitHub Pages
-1. Create a new repository on GitHub (e.g. `trade-logistics`).
-2. Push this repo:
-   ```bash
-   git remote add origin https://github.com/<YOUR_USERNAME>/<REPO_NAME>.git
-   git push -u origin main
-   ```
-3. In GitHub: **Settings → Pages → Build and deployment → Source: Deploy from a branch → Branch: `main` / `(root)` → Save**.
+## Highlights
+- **Official Brand Palette:** Deep Navy (`#0B2D5B`), Heritage Gold (`#D4AF37`), Ivory (`#F2EEE5`), Charcoal (`#2E2E2E`)
+- **Custom Vector Emblem:** [assets/arnia-logo.svg](assets/arnia-logo.svg) combining Letter A, symmetrical Persian wings, and Persian lotus
+- **Scroll-Driven Experience:** Top gold progress bar, hero parallax, 3D interactive flip cards for 4 multimodal channels (Air, Ocean, Road, Rail), 5-step origin-to-destination glowing timeline, and full world corridors map (North & South America, Europe, Asia, Australia)
+- **3-Path Inquiry System:** Logistics & Transit (requiring Final Destination), Trade & Products (Pistachios, Raisins, Dried Fruits), and General Partnership
+
+## Live Demo
+https://msnsoftware.github.io/trade-logistics/
