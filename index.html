@@ -1,0 +1,686 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="راهکارهای جامع بازرگانی بین‌المللی، حمل‌ونقل هوایی، دریایی، جاده‌ای، ریلی و امور گمرکی | International Trade & Multimodal Logistics" />
+  <title data-i18n="meta.title">آریا لجستیک | بازرگانی و حمل‌ونقل بین‌المللی</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Top Scroll Progress Bar -->
+  <div class="scroll-progress" aria-hidden="true">
+    <div class="scroll-progress__bar" id="scrollProgressBar"></div>
+  </div>
+
+  <!-- Navigation Header -->
+  <header class="navbar" id="navbar">
+    <div class="container navbar__inner">
+      <a href="#top" class="brand" aria-label="TradeLine Logistics Home">
+        <span class="brand__mark" aria-hidden="true">
+          <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect width="36" height="36" rx="10" fill="url(#brandGrad)" />
+            <path d="M9 21.5L18 11L27 21.5" stroke="#061124" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M12.5 24.5H23.5" stroke="#061124" stroke-width="2.6" stroke-linecap="round"/>
+            <circle cx="18" cy="18.5" r="2.2" fill="#061124"/>
+            <defs>
+              <linearGradient id="brandGrad" x1="0" y1="0" x2="36" y2="36" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#FFD13B"/>
+                <stop offset="1" stop-color="#F97316"/>
+              </linearGradient>
+            </defs>
+          </svg>
+        </span>
+        <span class="brand__text">
+          <strong data-i18n="brand.name">تریدلاین</strong>
+          <small data-i18n="brand.sub">بازرگانی و لجستیک</small>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="#modes" data-i18n="nav.modes">روش‌های حمل</a>
+        <a href="#journey" data-i18n="nav.journey">فرآیند ارسال</a>
+        <a href="#network" data-i18n="nav.network">شبکه جهانی</a>
+        <a href="#testimonials" data-i18n="nav.clients">مشتریان</a>
+        <a href="#contact" data-i18n="nav.contact">تماس</a>
+      </nav>
+
+      <div class="navbar__actions">
+        <button type="button" class="lang-toggle" id="langToggle" aria-label="Switch language">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="12" cy="12" r="9"/>
+            <path d="M3.6 9h16.8M3.6 15h16.8M12 3a14.5 14.5 0 0 0 0 18M12 3a14.5 14.5 0 0 1 0 18"/>
+          </svg>
+          <span id="langToggleLabel">EN</span>
+        </button>
+
+        <button type="button" class="btn btn--primary btn--sm" data-open-modal="track">
+          <span data-i18n="nav.track">رهگیری محموله</span>
+          <svg class="icon icon--arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+            <path d="M5 12h14M13 6l6 6-6 6"/>
+          </svg>
+        </button>
+
+        <button type="button" class="menu-toggle" id="menuToggle" aria-label="Toggle menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Drawer -->
+    <div class="mobile-menu" id="mobileMenu" hidden>
+      <a href="#modes" data-i18n="nav.modes">روش‌های حمل</a>
+      <a href="#journey" data-i18n="nav.journey">فرآیند ارسال</a>
+      <a href="#network" data-i18n="nav.network">شبکه جهانی</a>
+      <a href="#testimonials" data-i18n="nav.clients">مشتریان</a>
+      <a href="#contact" data-i18n="nav.contact">تماس</a>
+      <button type="button" class="btn btn--primary btn--full" data-open-modal="track" data-i18n="nav.track">رهگیری محموله</button>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero" aria-labelledby="heroHeading">
+      <div class="hero__bg" id="heroParallax" aria-hidden="true">
+        <img src="assets/hero-logistics.jpg" alt="" class="hero__img" loading="eager" fetchpriority="high" />
+        <div class="hero__overlay"></div>
+        <!-- Animated Ambient Pulse Beacons -->
+        <span class="beacon beacon--1"></span>
+        <span class="beacon beacon--2"></span>
+        <span class="beacon beacon--3"></span>
+      </div>
+
+      <div class="container hero__content">
+        <div class="hero__copy">
+          <div class="pill-badge reveal-up">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span data-i18n="hero.badge">یک محموله، چهار مسیر هوشمند جهانی</span>
+          </div>
+
+          <h1 id="heroHeading" class="hero__title reveal-up" data-delay="80">
+            <span data-i18n="hero.titleLine1">هوشمندانه‌تر بفرستید.</span>
+            <span class="text-gradient" data-i18n="hero.titleLine2">فراتر از مرزها بروید.</span>
+          </h1>
+
+          <p class="hero__desc reveal-up" data-delay="160" data-i18n="hero.desc">
+            راهکارهای یکپارچه بازرگانی بین‌المللی، حمل‌ونقل هوایی، دریایی، جاده‌ای و ریلی همراه با ترخیص گمرکی سریع و رهگیری لحظه‌ای در سراسر جهان.
+          </p>
+
+          <div class="hero__cta reveal-up" data-delay="240">
+            <button type="button" class="btn btn--primary btn--lg" data-open-modal="quote">
+              <span data-i18n="hero.ctaPrimary">دریافت استعلام رایگان</span>
+              <svg class="icon icon--arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                <path d="M5 12h14M13 6l6 6-6 6"/>
+              </svg>
+            </button>
+
+            <a href="#modes" class="btn btn--ghost btn--lg">
+              <span class="play-ring" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13l11-6.5-11-6.5z"/></svg>
+              </span>
+              <span data-i18n="hero.ctaSecondary">مشاهده ۴ مسیر حمل</span>
+            </a>
+          </div>
+
+          <!-- KPI Metrics Bar -->
+          <div class="hero__metrics reveal-up" data-delay="320">
+            <div class="metric">
+              <div class="metric__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"/>
+                  <path d="m3.3 7 8.7 5 8.7-5M12 22V12"/>
+                </svg>
+              </div>
+              <div>
+                <div class="metric__value"><span class="counter" data-target="50" data-suffix="K+">0</span></div>
+                <div class="metric__label" data-i18n="metrics.shipments">محموله تحویل‌شده</div>
+              </div>
+            </div>
+
+            <div class="metric">
+              <div class="metric__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <circle cx="12" cy="12" r="9"/>
+                  <path d="M3.6 9h16.8M3.6 15h16.8M12 3a14.5 14.5 0 0 0 0 18M12 3a14.5 14.5 0 0 1 0 18"/>
+                </svg>
+              </div>
+              <div>
+                <div class="metric__value"><span class="counter" data-target="120" data-suffix="+">0</span></div>
+                <div class="metric__label" data-i18n="metrics.countries">کشور تحت پوشش</div>
+              </div>
+            </div>
+
+            <div class="metric">
+              <div class="metric__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/>
+                  <path d="m9 12 2 2 4-4"/>
+                </svg>
+              </div>
+              <div>
+                <div class="metric__value"><span class="counter" data-target="99.9" data-decimals="1" data-suffix="%">0</span></div>
+                <div class="metric__label" data-i18n="metrics.ontime">تحویل به‌موقع</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <a href="#modes" class="scroll-cue" aria-label="Scroll to transport modes">
+        <span class="scroll-cue__mouse"><span class="scroll-cue__wheel"></span></span>
+      </a>
+    </section>
+
+    <!-- 4 Transport Modes Section (With 3D Scroll Reveal + Interactive Flip) -->
+    <section id="modes" class="section modes">
+      <div class="container">
+        <div class="section__head reveal-up">
+          <div>
+            <span class="eyebrow" data-i18n="modes.eyebrow">چهار مسیر حمل‌ونقل</span>
+            <h2 class="section__title">
+              <span data-i18n="modes.titlePart1">یک محموله،</span>
+              <span class="text-gradient" data-i18n="modes.titlePart2">چهار راه برای حرکت</span>
+            </h2>
+          </div>
+          <p class="section__hint" data-i18n="modes.hint">
+            روی هر کارت کلیک کنید تا ورق بخورد و جزئیات زمان، ظرفیت و خدمات گمرکی را ببینید.
+          </p>
+        </div>
+
+        <div class="modes-grid">
+          <!-- Card 1: Air Freight -->
+          <article class="flip-card reveal-tilt" data-delay="0" tabindex="0" role="button" aria-pressed="false">
+            <div class="flip-card__inner">
+              <div class="flip-card__front">
+                <div class="flip-card__media">
+                  <img src="assets/air-freight.jpg" alt="حمل‌ونقل هوایی - Air Freight" loading="lazy" />
+                  <span class="mode-tag">01</span>
+                </div>
+                <div class="flip-card__body">
+                  <h3 data-i18n="modes.air.title">حمل هوایی</h3>
+                  <p data-i18n="modes.air.short">ارسال فوق‌سریع برای محموله‌های فوری، حساس و با ارزش بالا در مسیرهای بین‌المللی.</p>
+                  <div class="flip-card__footer">
+                    <span class="flip-cue" data-i18n="modes.flipCta">مشاهده جزئیات</span>
+                    <span class="circle-arrow" aria-hidden="true">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+                    </span>
+                  </div>
+                </div>
+              </div>
+              <div class="flip-card__back">
+                <div class="flip-card__back-top">
+                  <span class="eyebrow" data-i18n="modes.air.badge">اکسپرس هوایی</span>
+                  <h3 data-i18n="modes.air.title">حمل هوایی</h3>
+                </div>
+                <ul class="spec-list">
+                  <li><span data-i18n="modes.spec.time">زمان تقریبی:</span> <strong data-i18n="modes.air.time">۱ تا ۴ روز کاری</strong></li>
+                  <li><span data-i18n="modes.spec.best">مناسب برای:</span> <strong data-i18n="modes.air.best">کالای فوری، دارو، قطعات</strong></li>
+                  <li><span data-i18n="modes.spec.customs">گمرک:</span> <strong data-i18n="modes.air.customs">ترخیص فرودگاهی ۲۴ ساعته</strong></li>
+                </ul>
+                <button type="button" class="btn btn--primary btn--full btn--sm" data-open-modal="quote" data-mode="air" data-i18n="modes.quoteBtn">استعلام این روش</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 2: Ocean Freight -->
+          <article class="flip-card reveal-tilt" data-delay="100" tabindex="0" role="button" aria-pressed="false">
+            <div class="flip-card__inner">
+              <div class="flip-card__front">
+                <div class="flip-card__media">
+                  <img src="assets/ocean-freight.jpg" alt="حمل‌ونقل دریایی - Ocean Freight" loading="lazy" />
+                  <span class="mode-tag">02</span>
+                </div>
+                <div class="flip-card__body">
+                  <h3 data-i18n="modes.ocean.title">حمل دریایی</h3>
+                  <p data-i18n="modes.ocean.short">مقرون‌به‌صرفه‌ترین مسیر برای محموله‌های حجیم، کانتینر دربست (FCL) و خرده‌بار (LCL).</p>
+                  <div class="flip-card__footer">
+                    <span class="flip-cue" data-i18n="modes.flipCta">مشاهده جزئیات</span>
+                    <span class="circle-arrow" aria-hidden="true">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+                    </span>
+                  </div>
+                </div>
+              </div>
+              <div class="flip-card__back">
+                <div class="flip-card__back-top">
+                  <span class="eyebrow" data-i18n="modes.ocean.badge">کانتینری FCL / LCL</span>
+                  <h3 data-i18n="modes.ocean.title">حمل دریایی</h3>
+                </div>
+                <ul class="spec-list">
+                  <li><span data-i18n="modes.spec.time">زمان تقریبی:</span> <strong data-i18n="modes.ocean.time">۱۲ تا ۲۸ روز</strong></li>
+                  <li><span data-i18n="modes.spec.best">مناسب برای:</span> <strong data-i18n="modes.ocean.best">تجارت عمده و ماشین‌آلات</strong></li>
+                  <li><span data-i18n="modes.spec.customs">گمرک:</span> <strong data-i18n="modes.ocean.customs">تخلیه و ترخیص بنادر اصلی</strong></li>
+                </ul>
+                <button type="button" class="btn btn--primary btn--full btn--sm" data-open-modal="quote" data-mode="ocean" data-i18n="modes.quoteBtn">استعلام این روش</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 3: Road Freight -->
+          <article class="flip-card reveal-tilt" data-delay="200" tabindex="0" role="button" aria-pressed="false">
+            <div class="flip-card__inner">
+              <div class="flip-card__front">
+                <div class="flip-card__media">
+                  <img src="assets/road-freight.jpg" alt="حمل‌ونقل جاده‌ای - Road Freight" loading="lazy" />
+                  <span class="mode-tag">03</span>
+                </div>
+                <div class="flip-card__body">
+                  <h3 data-i18n="modes.road.title">حمل جاده‌ای و ترانزیت</h3>
+                  <p data-i18n="modes.road.short">ناوگان تریلی‌های چادری و یخچالی برای ارسال مستقیم درب‌به‌درب در مسیرهای منطقه‌ای.</p>
+                  <div class="flip-card__footer">
+                    <span class="flip-cue" data-i18n="modes.flipCta">مشاهده جزئیات</span>
+                    <span class="circle-arrow" aria-hidden="true">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+                    </span>
+                  </div>
+                </div>
+              </div>
+              <div class="flip-card__back">
+                <div class="flip-card__back-top">
+                  <span class="eyebrow" data-i18n="modes.road.badge">ترانزیت زمینی CMR</span>
+                  <h3 data-i18n="modes.road.title">حمل جاده‌ای و ترانزیت</h3>
+                </div>
+                <ul class="spec-list">
+                  <li><span data-i18n="modes.spec.time">زمان تقریبی:</span> <strong data-i18n="modes.road.time">۳ تا ۱۰ روز</strong></li>
+                  <li><span data-i18n="modes.spec.best">مناسب برای:</span> <strong data-i18n="modes.road.best">ارسال درب‌به‌درب و منطقه‌ای</strong></li>
+                  <li><span data-i18n="modes.spec.customs">گمرک:</span> <strong data-i18n="modes.road.customs">کارنه تیر و مرزهای زمینی</strong></li>
+                </ul>
+                <button type="button" class="btn btn--primary btn--full btn--sm" data-open-modal="quote" data-mode="road" data-i18n="modes.quoteBtn">استعلام این روش</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 4: Rail Freight -->
+          <article class="flip-card reveal-tilt" data-delay="300" tabindex="0" role="button" aria-pressed="false">
+            <div class="flip-card__inner">
+              <div class="flip-card__front">
+                <div class="flip-card__media">
+                  <img src="assets/rail-freight.jpg" alt="حمل‌ونقل ریلی - Rail Freight" loading="lazy" />
+                  <span class="mode-tag">04</span>
+                </div>
+                <div class="flip-card__body">
+                  <h3 data-i18n="modes.rail.title">حمل ریلی بین‌المللی</h3>
+                  <p data-i18n="modes.rail.short">تعادل ایده‌آل بین سرعت و هزینه در کریدورهای ریلی آسیا و اروپا با امنیت بالا.</p>
+                  <div class="flip-card__footer">
+                    <span class="flip-cue" data-i18n="modes.flipCta">مشاهده جزئیات</span>
+                    <span class="circle-arrow" aria-hidden="true">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+                    </span>
+                  </div>
+                </div>
+              </div>
+              <div class="flip-card__back">
+                <div class="flip-card__back-top">
+                  <span class="eyebrow" data-i18n="modes.rail.badge">کریدور ریلی اوراسیا</span>
+                  <h3 data-i18n="modes.rail.title">حمل ریلی بین‌المللی</h3>
+                </div>
+                <ul class="spec-list">
+                  <li><span data-i18n="modes.spec.time">زمان تقریبی:</span> <strong data-i18n="modes.rail.time">۸ تا ۱۶ روز</strong></li>
+                  <li><span data-i18n="modes.spec.best">مناسب برای:</span> <strong data-i18n="modes.rail.best">بارهای سنگین و کانتینری</strong></li>
+                  <li><span data-i18n="modes.spec.customs">گمرک:</span> <strong data-i18n="modes.rail.customs">ترانزیت ریلی بدون توقف</strong></li>
+                </ul>
+                <button type="button" class="btn btn--primary btn--full btn--sm" data-open-modal="quote" data-mode="rail" data-i18n="modes.quoteBtn">استعلام این روش</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Scroll-Driven Shipment Journey Section -->
+    <section id="journey" class="section journey">
+      <div class="container">
+        <div class="section__head section__head--center reveal-up">
+          <span class="eyebrow" data-i18n="journey.eyebrow">مسیر هوشمند اسکرول</span>
+          <h2 class="section__title">
+            <span data-i18n="journey.titlePart1">از ثبت سفارش تا</span>
+            <span class="text-gradient" data-i18n="journey.titlePart2">تحویل نهایی در مقصد</span>
+          </h2>
+          <p class="section__subtitle" data-i18n="journey.subtitle">
+            با اسکرول به پایین، مسیر حرکت محموله و مراحل گمرکی شما گام‌به‌گام روشن می‌شود.
+          </p>
+        </div>
+
+        <div class="timeline" id="journeyTimeline">
+          <div class="timeline__track" aria-hidden="true">
+            <div class="timeline__fill" id="timelineFill"></div>
+          </div>
+
+          <div class="timeline__step" data-step="1">
+            <div class="timeline__node" aria-hidden="true"><span>01</span></div>
+            <div class="timeline__card">
+              <div class="timeline__badge" data-i18n="journey.s1.tag">گام اول • مشاوره و برنامه‌ریزی</div>
+              <h3 data-i18n="journey.s1.title">بررسی کالا و انتخاب بهترین مسیر</h3>
+              <p data-i18n="journey.s1.desc">کارشناسان بازرگانی بر اساس وزن، حجم و زمان‌بندی شما، بهینه‌ترین ترکیب حمل هوایی، دریایی، جاده‌ای یا ریلی را پیشنهاد می‌کنند.</p>
+            </div>
+          </div>
+
+          <div class="timeline__step" data-step="2">
+            <div class="timeline__node" aria-hidden="true"><span>02</span></div>
+            <div class="timeline__card">
+              <div class="timeline__badge" data-i18n="journey.s2.tag">گام دوم • اسناد و گمرک</div>
+              <h3 data-i18n="journey.s2.title">بسته‌بندی، بیمه و تشریفات گمرکی</h3>
+              <p data-i18n="journey.s2.desc">تنظیم کامل اسناد صادراتی و وارداتی، بیمه تمام‌خطر محموله و انجام سریع مراحل ترخیص بدون خواب سرمایه در گمرک.</p>
+            </div>
+          </div>
+
+          <div class="timeline__step" data-step="3">
+            <div class="timeline__node" aria-hidden="true"><span>03</span></div>
+            <div class="timeline__card">
+              <div class="timeline__badge" data-i18n="journey.s3.tag">گام سوم • حمل ترکیبی و پایش</div>
+              <h3 data-i18n="journey.s3.title">رهگیری لحظه‌ای در کریدورهای جهانی</h3>
+              <p data-i18n="journey.s3.desc">کنترل آنلاین وضعیت محموله در بنادر، فرودگاه‌ها و مرزهای زمینی و ریلی با گزارش‌دهی شفاف در هر نقطه عبور.</p>
+            </div>
+          </div>
+
+          <div class="timeline__step" data-step="4">
+            <div class="timeline__node" aria-hidden="true"><span>04</span></div>
+            <div class="timeline__card">
+              <div class="timeline__badge" data-i18n="journey.s4.tag">گام چهارم • تحویل درب انبار</div>
+              <h3 data-i18n="journey.s4.title">تحویل ایمن، به‌موقع و تضمینی</h3>
+              <p data-i18n="journey.s4.desc">ترخیص نهایی در کشور مقصد و تحویل مستقیم محموله در انبار یا فروشگاه شما با تطابق کامل اسناد تحویل.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Choose Us + Interactive Global Network Map -->
+    <section id="network" class="section network">
+      <div class="container network__grid">
+        <div class="network__info reveal-up">
+          <span class="eyebrow" data-i18n="network.eyebrow">چرا ما را انتخاب کنید</span>
+          <h2 class="section__title">
+            <span data-i18n="network.titlePart1">شریک قابل اعتماد</span>
+            <span class="text-gradient" data-i18n="network.titlePart2">تجارت بین‌المللی شما</span>
+          </h2>
+          <p class="section__subtitle" data-i18n="network.desc">
+            ترکیبی از فناوری ردیابی مدرن، شبکه کارگزاران بین‌المللی و تیم متخصص گمرک تا خیال شما از مبدأ تا مقصد آسوده باشد.
+          </p>
+
+          <div class="feature-stack">
+            <div class="feature-pill reveal-up" data-delay="60">
+              <span class="feature-pill__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8Z"/></svg>
+              </span>
+              <div>
+                <h3 data-i18n="network.f1.title">ارسال سریع و دقیق</h3>
+                <p data-i18n="network.f1.desc">برنامه‌ریزی دقیق زمان‌بندی برای تحویل به‌موقع محموله‌ها.</p>
+              </div>
+            </div>
+
+            <div class="feature-pill reveal-up" data-delay="120">
+              <span class="feature-pill__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/><path d="m9 12 2 2 4-4"/></svg>
+              </span>
+              <div>
+                <h3 data-i18n="network.f2.title">ایمنی و بیمه کامل</h3>
+                <p data-i18n="network.f2.desc">حفاظت کامل از بار با پوشش بیمه‌ای معتبر در تمام مسیر.</p>
+              </div>
+            </div>
+
+            <div class="feature-pill reveal-up" data-delay="180">
+              <span class="feature-pill__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3ZM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3Z"/></svg>
+              </span>
+              <div>
+                <h3 data-i18n="network.f3.title">پشتیبانی ۲۴/۷</h3>
+                <p data-i18n="network.f3.desc">پاسخگویی مستقیم کارشناسان حمل‌ونقل در تمام روزهای هفته.</p>
+              </div>
+            </div>
+
+            <div class="feature-pill reveal-up" data-delay="240">
+              <span class="feature-pill__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M3.6 9h16.8M3.6 15h16.8M12 3a14.5 14.5 0 0 0 0 18M12 3a14.5 14.5 0 0 1 0 18"/></svg>
+              </span>
+              <div>
+                <h3 data-i18n="network.f4.title">پوشش جهانی گمرک</h3>
+                <p data-i18n="network.f4.desc">ارتباط فعال با بنادر، فرودگاه‌ها و ایستگاه‌های ریلی کلیدی دنیا.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Interactive Glowing Trade Map -->
+        <div class="globe-card reveal-up" data-delay="140">
+          <div class="globe-card__header">
+            <span class="live-chip">
+              <span class="pulse-dot" aria-hidden="true"></span>
+              <span data-i18n="network.mapStatus">کریدورهای فعال تجارت</span>
+            </span>
+            <span class="globe-card__hub" id="activeHubLabel" data-i18n="network.defaultHub">روی نقاط درخشان هاور کنید</span>
+          </div>
+
+          <div class="trade-map" role="img" aria-label="Global shipping corridors map">
+            <svg viewBox="0 0 640 380" fill="none" xmlns="http://www.w3.org/2000/svg" class="trade-map__svg">
+              <defs>
+                <radialGradient id="globeGlow" cx="50%" cy="55%" r="55%">
+                  <stop offset="0%" stop-color="#1D4ED8" stop-opacity="0.38"/>
+                  <stop offset="65%" stop-color="#0A1B38" stop-opacity="0.15"/>
+                  <stop offset="100%" stop-color="#050E1E" stop-opacity="0"/>
+                </radialGradient>
+                <linearGradient id="arcGold" x1="0%" y1="0%" x2="100%" y2="0%">
+                  <stop offset="0%" stop-color="#38BDF8"/>
+                  <stop offset="50%" stop-color="#FFD13B"/>
+                  <stop offset="100%" stop-color="#F97316"/>
+                </linearGradient>
+              </defs>
+
+              <!-- Ambient Globe Sphere -->
+              <circle cx="320" cy="210" r="195" fill="url(#globeGlow)"/>
+              <ellipse cx="320" cy="210" rx="260" ry="135" stroke="rgba(56,189,248,0.14)" stroke-dasharray="3 6"/>
+              <ellipse cx="320" cy="210" rx="190" ry="135" stroke="rgba(56,189,248,0.12)" stroke-dasharray="3 6"/>
+              <ellipse cx="320" cy="210" rx="100" ry="135" stroke="rgba(56,189,248,0.12)" stroke-dasharray="3 6"/>
+              <line x1="60" y1="210" x2="580" y2="210" stroke="rgba(56,189,248,0.12)" stroke-dasharray="3 6"/>
+              <line x1="85" y1="150" x2="555" y2="150" stroke="rgba(56,189,248,0.09)" stroke-dasharray="3 6"/>
+              <line x1="85" y1="270" x2="555" y2="270" stroke="rgba(56,189,248,0.09)" stroke-dasharray="3 6"/>
+
+              <!-- Stylized Continent Dot Silhouettes -->
+              <g fill="rgba(148,197,255,0.28)">
+                <!-- Americas -->
+                <circle cx="130" cy="145" r="3"/><circle cx="145" cy="140" r="3"/><circle cx="160" cy="150" r="3"/>
+                <circle cx="150" cy="165" r="3"/><circle cx="168" cy="175" r="3"/><circle cx="180" cy="215" r="3"/>
+                <circle cx="195" cy="240" r="3"/><circle cx="188" cy="265" r="3"/>
+                <!-- Europe -->
+                <circle cx="295" cy="128" r="3"/><circle cx="312" cy="122" r="3"/><circle cx="330" cy="128" r="3"/>
+                <circle cx="308" cy="142" r="3"/><circle cx="326" cy="144" r="3"/><circle cx="344" cy="138" r="3"/>
+                <!-- Middle East & Africa -->
+                <circle cx="318" cy="185" r="3"/><circle cx="336" cy="198" r="3"/><circle cx="348" cy="222" r="3"/>
+                <circle cx="366" cy="168" r="3.2"/><circle cx="384" cy="176" r="3.2"/><circle cx="395" cy="192" r="3"/>
+                <!-- Asia -->
+                <circle cx="418" cy="148" r="3"/><circle cx="442" cy="142" r="3"/><circle cx="468" cy="152" r="3"/>
+                <circle cx="492" cy="166" r="3"/><circle cx="510" cy="178" r="3"/><circle cx="458" cy="184" r="3"/>
+                <circle cx="482" cy="202" r="3"/><circle cx="515" cy="258" r="3"/><circle cx="534" cy="268" r="3"/>
+              </g>
+
+              <!-- Animated Golden Trade Arcs -->
+              <path class="route-arc" d="M384 176 Q345 110 308 134" stroke="url(#arcGold)" stroke-width="2.2" stroke-linecap="round"/>
+              <path class="route-arc route-arc--2" d="M384 176 Q445 120 502 172" stroke="url(#arcGold)" stroke-width="2.2" stroke-linecap="round"/>
+              <path class="route-arc route-arc--3" d="M308 134 Q225 90 155 156" stroke="url(#arcGold)" stroke-width="2.2" stroke-linecap="round"/>
+              <path class="route-arc route-arc--4" d="M384 176 Q430 225 486 210" stroke="url(#arcGold)" stroke-width="2" stroke-linecap="round"/>
+
+              <!-- Pulsing Interactive Trade Hubs -->
+              <g class="map-hub" data-hub-fa="بندرعباس / دبی — هاب دریایی و ترانزیت" data-hub-en="Bandar Abbas / Dubai — Maritime Hub" tabindex="0">
+                <circle class="map-hub__ring" cx="384" cy="176" r="14"/>
+                <circle class="map-hub__dot" cx="384" cy="176" r="5.5"/>
+              </g>
+              <g class="map-hub" data-hub-fa="روتردام / هامبورگ — دروازه اروپا" data-hub-en="Rotterdam / Hamburg — European Gateway" tabindex="0">
+                <circle class="map-hub__ring" cx="308" cy="134" r="14"/>
+                <circle class="map-hub__dot" cx="308" cy="134" r="5.5"/>
+              </g>
+              <g class="map-hub" data-hub-fa="شانگهای — قطب صادرات آسیا" data-hub-en="Shanghai — East Asia Freight Hub" tabindex="0">
+                <circle class="map-hub__ring" cx="502" cy="172" r="14"/>
+                <circle class="map-hub__dot" cx="502" cy="172" r="5.5"/>
+              </g>
+              <g class="map-hub" data-hub-fa="نیویورک — مسیر اقیانوس اطلس" data-hub-en="New York — Transatlantic Hub" tabindex="0">
+                <circle class="map-hub__ring" cx="155" cy="156" r="14"/>
+                <circle class="map-hub__dot" cx="155" cy="156" r="5.5"/>
+              </g>
+              <g class="map-hub" data-hub-fa="سنگاپور — تقاطع دریایی جنوب شرق" data-hub-en="Singapore — Southeast Maritime Hub" tabindex="0">
+                <circle class="map-hub__ring" cx="486" cy="210" r="14"/>
+                <circle class="map-hub__dot" cx="486" cy="210" r="5.5"/>
+              </g>
+            </svg>
+          </div>
+
+          <div class="globe-card__stats">
+            <div><strong data-i18n="network.stat1Val">۴ مود حمل</strong><span data-i18n="network.stat1Lbl">هوایی، دریایی، جاده‌ای، ریلی</span></div>
+            <div><strong data-i18n="network.stat2Val">گمرک یکپارچه</strong><span data-i18n="network.stat2Lbl">صادرات، واردات و ترانزیت</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="section testimonials">
+      <div class="container testimonials__grid">
+        <div class="reveal-up">
+          <span class="eyebrow" data-i18n="testimonials.eyebrow">دیدگاه مشتریان</span>
+          <h2 class="section__title">
+            <span data-i18n="testimonials.titlePart1">مورد اعتماد</span>
+            <span class="text-gradient" data-i18n="testimonials.titlePart2">کسب‌وکارهای بین‌المللی</span>
+          </h2>
+          <p class="section__subtitle" data-i18n="testimonials.subtitle">
+            تجربه واقعی شرکت‌های بازرگانی و تولیدی در ارسال محموله‌های صادراتی و وارداتی.
+          </p>
+        </div>
+
+        <div class="testimonial-card reveal-up" data-delay="120" aria-live="polite">
+          <div class="testimonial-card__quote-mark" aria-hidden="true">“</div>
+          <blockquote class="testimonial-card__text" id="testimonialText"></blockquote>
+          <div class="testimonial-card__footer">
+            <div class="testimonial-card__author">
+              <div class="avatar" id="testimonialAvatar" aria-hidden="true">AM</div>
+              <div>
+                <strong id="testimonialName"></strong>
+                <small id="testimonialRole"></small>
+              </div>
+            </div>
+            <div class="testimonial-card__controls">
+              <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+              <div class="slider-btns">
+                <button type="button" class="icon-btn" id="prevTestimonial" aria-label="Previous testimonial">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="m15 18-6-6 6-6"/></svg>
+                </button>
+                <button type="button" class="icon-btn" id="nextTestimonial" aria-label="Next testimonial">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="m9 18 6-6-6-6"/></svg>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Final CTA Banner -->
+    <section id="contact" class="section cta-section">
+      <div class="container">
+        <div class="cta-banner reveal-up">
+          <div class="cta-banner__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="3" y="5" width="18" height="14" rx="2.5"/>
+              <path d="m3.5 7 8.5 6 8.5-6"/>
+            </svg>
+          </div>
+          <div class="cta-banner__copy">
+            <h2 data-i18n="cta.title">آماده ارسال محموله هستید؟</h2>
+            <p data-i18n="cta.desc">همین امروز استعلام اختصاصی مسیر، زمان و تعرفه حمل‌ونقل بین‌المللی خود را دریافت کنید.</p>
+          </div>
+          <button type="button" class="btn btn--primary btn--lg" data-open-modal="quote">
+            <span data-i18n="cta.button">درخواست استعلام قیمت</span>
+            <svg class="icon icon--arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+              <path d="M5 12h14M13 6l6 6-6 6"/>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <strong data-i18n="brand.name">تریدلاین</strong>
+        <span>•</span>
+        <span data-i18n="footer.tagline">تجارت، گمرک و لجستیک چهارمسیره بین‌المللی</span>
+      </div>
+      <div class="footer__meta" data-i18n="footer.copy">
+        © ۲۰۲۶ تمامی حقوق محفوظ است — آماده شخصی‌سازی برند و انتشار روی GitHub Pages
+      </div>
+    </div>
+  </footer>
+
+  <!-- Interactive Modal (Quote Calculator & Shipment Tracker) -->
+  <div class="modal-backdrop" id="modalBackdrop" hidden>
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <div class="modal__header">
+        <h3 id="modalTitle"></h3>
+        <button type="button" class="icon-btn" id="closeModal" aria-label="Close modal">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M18 6 6 18M6 6l12 12"/></svg>
+        </button>
+      </div>
+
+      <!-- Quote Panel -->
+      <form class="modal__panel" id="quotePanel" hidden>
+        <div class="form-row">
+          <label for="quoteMode" data-i18n="modal.modeLabel">روش حمل‌ونقل</label>
+          <select id="quoteMode">
+            <option value="air" data-i18n="modes.air.title">حمل هوایی</option>
+            <option value="ocean" data-i18n="modes.ocean.title">حمل دریایی</option>
+            <option value="road" data-i18n="modes.road.title">حمل جاده‌ای و ترانزیت</option>
+            <option value="rail" data-i18n="modes.rail.title">حمل ریلی بین‌المللی</option>
+          </select>
+        </div>
+        <div class="form-grid">
+          <div class="form-row">
+            <label for="quoteOrigin" data-i18n="modal.originLabel">مبدأ</label>
+            <input id="quoteOrigin" type="text" required placeholder="تهران / شانگهای" />
+          </div>
+          <div class="form-row">
+            <label for="quoteDest" data-i18n="modal.destLabel">مقصد</label>
+            <input id="quoteDest" type="text" required placeholder="هامبورگ / دبی" />
+          </div>
+        </div>
+        <div class="form-row">
+          <label for="quoteWeight" data-i18n="modal.weightLabel">وزن تقریبی (کیلوگرم)</label>
+          <input id="quoteWeight" type="number" min="10" max="500000" value="500" required />
+        </div>
+        <div class="estimate-box" id="estimateBox">
+          <span data-i18n="modal.estimateLabel">برآورد اولیه هوشمند:</span>
+          <strong id="estimateOutput">$1,450 • 3–5 Days</strong>
+        </div>
+        <button type="submit" class="btn btn--primary btn--full" data-i18n="modal.submitQuote">ثبت درخواست استعلام</button>
+        <p class="form-feedback" id="quoteFeedback" aria-live="polite"></p>
+      </form>
+
+      <!-- Track Panel -->
+      <form class="modal__panel" id="trackPanel" hidden>
+        <div class="form-row">
+          <label for="trackCode" data-i18n="modal.trackLabel">کد رهگیری محموله</label>
+          <input id="trackCode" type="text" value="TL-2026-8841" required />
+        </div>
+        <button type="submit" class="btn btn--primary btn--full" data-i18n="modal.trackBtn">بررسی وضعیت محموله</button>
+        <div class="track-result" id="trackResult" hidden>
+          <div class="track-result__head">
+            <strong id="trackResultCode">TL-2026-8841</strong>
+            <span class="status-pill" data-i18n="modal.trackStatus">در حال ترانزیت دریایی</span>
+          </div>
+          <div class="track-steps">
+            <div class="track-step is-done" data-i18n="modal.t1">ثبت سفارش و بارگیری در مبدأ</div>
+            <div class="track-step is-done" data-i18n="modal.t2">ترخیص گمرکی صادرات</div>
+            <div class="track-step is-active" data-i18n="modal.t3">در مسیر کریدور بین‌المللی</div>
+            <div class="track-step" data-i18n="modal.t4">تحویل نهایی در مقصد</div>
+          </div>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
