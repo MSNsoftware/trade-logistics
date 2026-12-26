@@ -1716,6 +1716,8 @@ html[dir="rtl"] .feature-pill:hover { transform: translateX(-4px); }
   margin-bottom: 0.75rem;
 }
 
+.form-row[hidden] { display: none; }
+
 .form-row label {
   font-size: 0.8rem;
   font-weight: 600;

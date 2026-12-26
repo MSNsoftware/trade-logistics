@@ -130,8 +130,8 @@
       "trade.p2.desc": "International trade opportunities across selected raisin grades aligned with buyer specifications.",
       "trade.p3.title": "Dried Fruits",
       "trade.p3.desc": "Sourcing and commercial connections for selected dried fruit products based on market demand.",
-      "trade.p4.title": "Other Agricultural Products",
-      "trade.p4.desc": "Additional agricultural commodities evaluated based on sourcing feasibility and buyer requirements.",
+      "trade.p4.title": "Other Products",
+      "trade.p4.desc": "Additional commercial products and commodities evaluated based on sourcing feasibility and buyer requirements.",
       "trade.inquireBtn": "Submit Product Inquiry →",
       "insights.eyebrow": "ARNIA INSIGHTS & NEWS",
       "insights.titlePart1": "Perspectives on",
@@ -185,6 +185,7 @@
       "form.weight": "Weight / Volume",
       "form.cargo": "Cargo Description & Notes",
       "form.product": "Product of Interest",
+      "form.customProduct": "Specify Product Name *",
       "form.qty": "Required Quantity",
       "form.destMarket": "Destination Market",
       "form.specs": "Specifications & Packaging",
@@ -321,8 +322,8 @@
       "trade.p2.desc": "فعالیت تجاری در ارقام متنوع کشمش متناسب با استانداردها و نیاز خریداران.",
       "trade.p3.title": "خشکبار منتخب",
       "trade.p3.desc": "ایجاد ارتباط تأمین و فروش برای انواع میوه‌های خشک و خشکبار بر اساس تقاضای بازار.",
-      "trade.p4.title": "سایر محصولات کشاورزی",
-      "trade.p4.desc": "بررسی درخواست‌های سایر اقلام کشاورزی بر مبنای امکان تأمین و شرایط تجاری خریدار.",
+      "trade.p4.title": "سایر محصولات",
+      "trade.p4.desc": "بررسی درخواست‌های سایر محصولات و اقلام تجاری بر مبنای امکان تأمین و شرایط خریدار.",
       "trade.inquireBtn": "ثبت استعلام محصول ←",
       "insights.eyebrow": "مقالات و دیدگاه‌های آرنیا",
       "insights.titlePart1": "تحلیل‌ها و دانش",
@@ -356,7 +357,7 @@
       "footer.copy": "© ۲۰۲۶ آرنیا (ARNIA). تمامی حقوق محفوظ است.",
       "modal.title": "ثبت درخواست با آرنیا (ARNIA)",
       "modal.tabLogistics": "حمل و ترانزیت",
-      "modal.tabTrade": "تجارت و خشکبار",
+      "modal.tabTrade": "تجارت و محصولات",
       "modal.tabPartner": "همکاری تجاری",
       "modal.finalDestNote": "نکته مهم: لطفاً مقصد نهایی محموله را (نه فقط اولین مرز ترانزیتی) وارد کنید تا کل مسیر از مبدأ تا مقصد ارزیابی شود.",
       "modal.submitLogistics": "ارسال درخواست حمل‌ونقل",
@@ -376,6 +377,7 @@
       "form.weight": "وزن یا حجم تقریبی",
       "form.cargo": "شرح کالا و توضیحات تکمیلی",
       "form.product": "محصول مورد نظر",
+      "form.customProduct": "نام محصول مورد نظر *",
       "form.qty": "مقدار مورد نیاز",
       "form.destMarket": "بازار / کشور مقصد",
       "form.specs": "مشخصات فنی و بسته‌بندی",
@@ -512,8 +514,8 @@
       "trade.p2.desc": "Alıcı standartlarına uygun seçili kuru üzüm kalitelerinde uluslararası ticaret fırsatları.",
       "trade.p3.title": "Kuru Meyveler",
       "trade.p3.desc": "Pazar talebine göre seçkin kuru meyve ürünleri için tedarik ve ticari bağlantılar.",
-      "trade.p4.title": "Diğer Tarım Ürünleri",
-      "trade.p4.desc": "Tedarik imkanlarına ve alıcı taleplerine göre değerlendirilen diğer tarımsal emtialar.",
+      "trade.p4.title": "Diğer Ürünler",
+      "trade.p4.desc": "Tedarik imkanlarına ve alıcı taleplerine göre değerlendirilen diğer ticari ürünler ve emtialar.",
       "trade.inquireBtn": "Ürün Talebi Gönder →",
       "insights.eyebrow": "ARNIA İÇGÖRÜLER VE HABERLER",
       "insights.titlePart1": "Küresel Ticaret ve Lojistik",
@@ -567,6 +569,7 @@
       "form.weight": "Ağırlık / Hacim",
       "form.cargo": "Yük Açıklaması ve Notlar",
       "form.product": "İlgilenilen Ürün",
+      "form.customProduct": "Ürün Adını Belirtin *",
       "form.qty": "Gerekli Miktar",
       "form.destMarket": "Hedef Pazar",
       "form.specs": "Özellikler ve Ambalaj",
@@ -703,8 +706,8 @@
       "trade.p2.desc": "فرص تجارة دولية لدرجات متنوعة من الزبيب وفقاً لمواصفات المشترين.",
       "trade.p3.title": "الفواكه المجففة",
       "trade.p3.desc": "توريد وروابط تجارية لمجموعة مختارة من الفواكه المجففة حسب طلب السوق.",
-      "trade.p4.title": "منتجات زراعية أخرى",
-      "trade.p4.desc": "تقييم طلبات السلع الزراعية الإضافية بناءً على إمكانية التوريد ومتطلبات المشتري.",
+      "trade.p4.title": "منتجات أخرى",
+      "trade.p4.desc": "تقييم طلبات المنتجات والسلع التجارية الأخرى بناءً على إمكانية التوريد ومتطلبات المشتري.",
       "trade.inquireBtn": "تقديم طلب منتج ←",
       "insights.eyebrow": "رؤى وأخبار آرنيا",
       "insights.titlePart1": "رؤى متخصصة حول",
@@ -758,6 +761,7 @@
       "form.weight": "الوزن / الحجم التقريبي",
       "form.cargo": "وصف البضاعة وملاحظات إضافية",
       "form.product": "المنتج المطلوب",
+      "form.customProduct": "حدد اسم المنتج *",
       "form.qty": "الكمية المطلوبة",
       "form.destMarket": "السوق / الدولة المستهدفة",
       "form.specs": "المواصفات والتعبئة",
@@ -774,10 +778,10 @@
   };
 
   const PLACEHOLDERS = {
-    en: { logOrigin: "e.g. Herat / Tehran", logDest: "e.g. California / Sydney", logWeight: "e.g. 12 Tons / 20ft FCL", trQty: "e.g. 5 Metric Tons", trMarket: "e.g. Germany / UAE / USA" },
-    fa: { logOrigin: "مثلاً هرات / تهران", logDest: "مثلاً کالیفرنیا / سیدنی", logWeight: "مثلاً ۱۲ تن / کانتینر ۲۰ فوت", trQty: "مثلاً ۵ تن", trMarket: "مثلاً آلمان / امارات / آمریکا" },
-    tr: { logOrigin: "örn. Herat / Tahran", logDest: "örn. Kaliforniya / Sidney", logWeight: "örn. 12 Ton / 20ft FCL", trQty: "örn. 5 Ton", trMarket: "örn. Almanya / BAE / ABD" },
-    ar: { logOrigin: "مثال: هرات / طهران", logDest: "مثال: كاليفورنيا / سيدني", logWeight: "مثال: 12 طن / حاوية 20 قدم", trQty: "مثال: 5 أطنان", trMarket: "مثال: ألمانيا / الإمارات / أمريكا" }
+    en: { logOrigin: "e.g. Herat / Tehran", logDest: "e.g. California / Sydney", logWeight: "e.g. 12 Tons / 20ft FCL", trCustomProduct: "e.g. Saffron, Dates, Commercial Goods", trQty: "e.g. 5 Metric Tons", trMarket: "e.g. Germany / UAE / USA" },
+    fa: { logOrigin: "مثلاً هرات / تهران", logDest: "مثلاً کالیفرنیا / سیدنی", logWeight: "مثلاً ۱۲ تن / کانتینر ۲۰ فوت", trCustomProduct: "مثلاً زعفران، خرما یا کالای تجاری مورد نظر", trQty: "مثلاً ۵ تن", trMarket: "مثلاً آلمان / امارات / آمریکا" },
+    tr: { logOrigin: "örn. Herat / Tahran", logDest: "örn. Kaliforniya / Sidney", logWeight: "örn. 12 Ton / 20ft FCL", trCustomProduct: "örn. Safran, Hurma, Ticari Ürünler", trQty: "örn. 5 Ton", trMarket: "örn. Almanya / BAE / ABD" },
+    ar: { logOrigin: "مثال: هرات / طهران", logDest: "مثال: كاليفورنيا / سيدني", logWeight: "مثال: 12 طن / حاوية 20 قدم", trCustomProduct: "مثال: الزعفران، التمور أو السلع التجارية", trQty: "مثال: 5 أطنان", trMarket: "مثال: ألمانيا / الإمارات / أمريكا" }
   };
 
   const urlLang = new URLSearchParams(window.location.search).get("lang");
@@ -1003,12 +1007,26 @@
 
   tabs.forEach((btn) => btn.addEventListener("click", () => selectTab(btn.dataset.tab)));
 
+  const trProductSelect = document.getElementById("trProduct");
+  const trCustomProductRow = document.getElementById("trCustomProductRow");
+  const trCustomProductInput = document.getElementById("trCustomProduct");
+
+  function syncCustomProductField() {
+    const isOther = trProductSelect.value === "other";
+    trCustomProductRow.hidden = !isOther;
+    trCustomProductInput.required = isOther;
+    if (!isOther) trCustomProductInput.value = "";
+  }
+
+  trProductSelect.addEventListener("change", syncCustomProductField);
+
   function openModal(tabKey, opts = {}) {
     modalBackdrop.hidden = false;
     document.body.style.overflow = "hidden";
     selectTab(tabKey || "logistics");
     if (opts.mode) document.getElementById("logMode").value = opts.mode;
-    if (opts.product) document.getElementById("trProduct").value = opts.product;
+    if (opts.product) trProductSelect.value = opts.product;
+    syncCustomProductField();
   }
 
   function closeModal() {

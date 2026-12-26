@@ -712,8 +712,8 @@
             </article>
 
             <article class="product-card reveal-up" data-delay="240">
-              <h3 data-i18n="trade.p4.title">Other Agricultural Products</h3>
-              <p data-i18n="trade.p4.desc">Additional agricultural commodities evaluated based on sourcing feasibility and buyer requirements.</p>
+              <h3 data-i18n="trade.p4.title">Other Products</h3>
+              <p data-i18n="trade.p4.desc">Additional commercial products and commodities evaluated based on sourcing feasibility and buyer requirements.</p>
               <button type="button" class="text-link" data-open-modal="trade" data-product="other" data-i18n="trade.inquireBtn">Submit Product Inquiry →</button>
             </article>
           </div>
@@ -969,13 +969,17 @@
               <option value="pistachios" data-i18n="trade.p1.title">Pistachios</option>
               <option value="raisins" data-i18n="trade.p2.title">Raisins</option>
               <option value="dried-fruits" data-i18n="trade.p3.title">Dried Fruits</option>
-              <option value="other" data-i18n="trade.p4.title">Other Agricultural Products</option>
+              <option value="other" data-i18n="trade.p4.title">Other Products</option>
             </select>
           </div>
           <div class="form-row">
             <label for="trQty" data-i18n="form.qty">Required Quantity</label>
             <input id="trQty" type="text" placeholder="e.g. 5 Metric Tons" required />
           </div>
+        </div>
+        <div class="form-row" id="trCustomProductRow" hidden>
+          <label for="trCustomProduct" data-i18n="form.customProduct">Product Name *</label>
+          <input id="trCustomProduct" type="text" placeholder="e.g. Saffron, Dates, Industrial Goods" />
         </div>
         <div class="form-row">
           <label for="trMarket" data-i18n="form.destMarket">Destination Market</label>
@@ -1025,6 +1029,6 @@
     </div>
   </div>
 
-  <script src="app.js"></script>
+  <script src="app.js?v=4"></script>
 </body>
 </html>
