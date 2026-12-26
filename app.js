@@ -12,7 +12,8 @@
       "nav.insights": "Insights",
       "nav.contact": "Contact",
       "nav.cta": "Request an Inquiry",
-      "hero.badge": "ARNIA • ROOTED IN HERITAGE, DRIVEN BY GLOBAL VISION",
+      "nav.skip": "Skip to content",
+      "hero.slogan": "Rooted in Heritage, Driven by Global Vision",
       "hero.titleLine1": "From Origin to Destination.",
       "hero.titleLine2": "One Complete Logistics Solution.",
       "hero.desc": "ARNIA provides end-to-end international logistics, transit solutions, customs-related support, and agricultural trade. Whether moving cargo from Afghanistan to California, Sydney, Europe, or Asia, we manage the entire journey through a single reliable point of contact.",
@@ -49,7 +50,8 @@
       "services.titlePart1": "Multimodal Freight,",
       "services.titlePart2": "Managed as One Journey",
       "services.hint": "Click any transport card to flip it and inspect scope, customs support, and submit a route inquiry.",
-      "modes.flipCta": "Flip for details",
+      "modes.flipCta": "View scope & customs",
+      "modes.backBtn": "Back",
       "modes.quoteBtn": "Inquire This Mode",
       "modes.spec.scope": "Scope:",
       "modes.spec.best": "Ideal For:",
@@ -89,13 +91,13 @@
       "journey.eyebrow": "HOW WE WORK • FROM ORIGIN TO DESTINATION",
       "journey.titlePart1": "One Shipment.",
       "journey.titlePart2": "Five Coordinated Steps.",
-      "journey.subtitle": "Scroll down to follow how ARNIA manages your cargo continuously from initial inquiry to final destination handover.",
+      "journey.subtitle": "Every stage from initial origin arrangements to final destination handover managed by one team.",
       "journey.s1.tag": "Step 01 • Assessment",
       "journey.s1.title": "Understanding Your Requirements",
       "journey.s1.desc": "We review cargo details, exact origin, final destination, schedule, and regulatory requirements.",
       "journey.s2.tag": "Step 02 • Route Architecture",
       "journey.s2.title": "Planning the Complete Journey",
-      "journey.s2.desc": "We design the optimal multimodal route—combining road, sea, air, or rail—for the entire trip, not just one border segment.",
+      "journey.s2.desc": "We plan the multimodal route across road, sea, air, or rail for the entire trip, from origin to destination.",
       "journey.s3.tag": "Step 03 • Full Execution",
       "journey.s3.title": "Managing the Transportation Process",
       "journey.s3.desc": "Origin arrangements, transit management, and customs-related coordination handled under one accountable team.",
@@ -104,11 +106,11 @@
       "journey.s4.desc": "Clear status communication at every transit corridor, port, and transfer point through a single contact.",
       "journey.s5.tag": "Step 05 • Handover",
       "journey.s5.title": "Destination Completion",
-      "journey.s5.desc": "Coordinating destination-side arrangements to complete delivery safely at your final market—from California to Sydney or Europe.",
+      "journey.s5.desc": "Coordinating destination-side arrangements to complete delivery safely at your final market, including California, Sydney, and Europe.",
       "network.eyebrow": "OUR NETWORK",
       "network.titlePart1": "Connecting Regional Origins",
       "network.titlePart2": "to Global Destinations",
-      "network.desc": "With deep regional experience across Iran and Afghanistan—including the strategic Dogharoun–Islam Qala border gateway—ARNIA manages complete international journeys rather than isolated border legs.",
+      "network.desc": "With regional experience across Iran and Afghanistan, including the Dogharoun–Islam Qala border gateway, ARNIA manages complete international journeys rather than isolated border legs.",
       "network.f1.title": "Dogharoun–Islam Qala Gateway",
       "network.f1.desc": "Strategic Iran–Afghanistan cross-border corridor serving regional transit and trade.",
       "network.f2.title": "Intercontinental Example Corridors",
@@ -116,7 +118,7 @@
       "network.f3.title": "Route-Specific Assessment",
       "network.f3.desc": "Every route is evaluated individually for cargo requirements, feasibility, and applicable regulations.",
       "network.mapStatus": "Origin-to-Destination Corridors",
-      "network.defaultHub": "Hover or tap a destination hub",
+      "network.defaultHub": "Dogharoun Gateway (Iran ↔ Afghanistan)",
       "network.mapNote": "Illustrative international corridors linking Iran & Afghanistan with Europe, Asia, North & South America, and Australia. Each shipment route is evaluated individually.",
       "trade.eyebrow": "TRADE & PRODUCTS",
       "trade.titlePart1": "Agricultural Trade &",
@@ -132,7 +134,7 @@
       "trade.p3.desc": "Sourcing and commercial connections for selected dried fruit products based on market demand.",
       "trade.p4.title": "Other Products",
       "trade.p4.desc": "Additional commercial products and commodities evaluated based on sourcing feasibility and buyer requirements.",
-      "trade.inquireBtn": "Submit Product Inquiry →",
+      "trade.inquireBtn": "Submit Product Inquiry",
       "insights.eyebrow": "ARNIA INSIGHTS & NEWS",
       "insights.titlePart1": "Perspectives on",
       "insights.titlePart2": "Global Trade & Logistics",
@@ -153,7 +155,7 @@
       "contact.p1Name": "Mohammadreza Pouladi",
       "contact.p2Name": "Poulad Pouladi",
       "contact.whatsapp": "WhatsApp",
-      "cta.location": "Base: Iran — Global Operations",
+      "cta.location": "Base: Iran (Global Operations)",
       "cta.btnLogistics": "Logistics & Transit Inquiry",
       "cta.btnTrade": "Trade & Product Inquiry",
       "cta.btnPartner": "General Partnership",
@@ -167,7 +169,7 @@
       "modal.tabLogistics": "Logistics",
       "modal.tabTrade": "Trade & Products",
       "modal.tabPartner": "Partnership",
-      "modal.finalDestNote": "Important: Please specify the final destination—not only the first transit border—so we can evaluate the complete origin-to-destination route.",
+      "modal.finalDestNote": "Please specify the final destination, not only the first transit border, so we can evaluate the complete origin-to-destination route.",
       "modal.submitLogistics": "Submit Logistics Inquiry",
       "modal.submitTrade": "Submit Trade Inquiry",
       "modal.submitPartner": "Submit Partnership Inquiry",
@@ -204,7 +206,8 @@
       "nav.insights": "مقالات",
       "nav.contact": "تماس با ما",
       "nav.cta": "ثبت درخواست",
-      "hero.badge": "ARNIA • ریشه‌دار در اصالت، پیشرو با نگاه جهانی",
+      "nav.skip": "پرش به محتوای اصلی",
+      "hero.slogan": "ریشه‌دار در اصالت، پیشرو با نگاه جهانی",
       "hero.titleLine1": "از مبدأ تا مقصد نهایی.",
       "hero.titleLine2": "یک راهکار کامل لجستیک بین‌المللی.",
       "hero.desc": "آرنیا ارائه‌دهنده خدمات حمل‌ونقل بین‌المللی از مبدأ تا مقصد، ترانزیت، پشتیبانی امور گمرکی و تجارت محصولات کشاورزی است. از افغانستان به کالیفرنیا، سیدنی، اروپا یا آسیا، کل مسیر حمل را با یک نقطه تماس واحد مدیریت می‌کنیم.",
@@ -241,7 +244,8 @@
       "services.titlePart1": "حمل‌ونقل چندوجهی،",
       "services.titlePart2": "با مدیریت یکپارچه",
       "services.hint": "روی هر کارت کلیک کنید تا ورق بخورد و محدوده خدمات، پشتیبانی گمرکی و ثبت درخواست را ببینید.",
-      "modes.flipCta": "مشاهده جزئیات",
+      "modes.flipCta": "محدوده اجرا و گمرک",
+      "modes.backBtn": "بازگشت",
       "modes.quoteBtn": "درخواست برای این مسیر",
       "modes.spec.scope": "محدوده اجرا:",
       "modes.spec.best": "مناسب برای:",
@@ -281,7 +285,7 @@
       "journey.eyebrow": "شیوه کار ما • از مبدأ تا مقصد",
       "journey.titlePart1": "یک محموله.",
       "journey.titlePart2": "پنج گام هماهنگ و پیوسته.",
-      "journey.subtitle": "با اسکرول به پایین ببینید آرنیا چگونه محموله شما را از ثبت درخواست تا تحویل نهایی مدیریت می‌کند.",
+      "journey.subtitle": "تمام مراحل حمل از برنامه‌ریزی اولیه در مبدأ تا تحویل نهایی زیر نظر یک تیم واحد مدیریت می‌شود.",
       "journey.s1.tag": "گام ۰۱ • ارزیابی اولیه",
       "journey.s1.title": "شناخت دقیق نیازها و مشخصات کالا",
       "journey.s1.desc": "بررسی نوع کالا، مبدأ دقیق، مقصد نهایی، زمان‌بندی و الزامات قانونی محموله.",
@@ -300,7 +304,7 @@
       "network.eyebrow": "شبکه ارتباطی ما",
       "network.titlePart1": "اتصال مبدأهای منطقه‌ای",
       "network.titlePart2": "به مقاصد جهانی",
-      "network.desc": "با تجربه عملی در مسیرهای ایران و افغانستان—از جمله گذرگاه راهبردی دوغارون و اسلام‌قلعه—آرنیا کل مسیر بین‌المللی محموله را به‌صورت یکپارچه مدیریت می‌کند.",
+      "network.desc": "با تجربه عملی در مسیرهای ایران و افغانستان، از جمله گذرگاه راهبردی دوغارون و اسلام‌قلعه، آرنیا کل مسیر بین‌المللی محموله را به‌صورت یکپارچه مدیریت می‌کند.",
       "network.f1.title": "گذرگاه مرزی دوغارون – اسلام‌قلعه",
       "network.f1.desc": "کریدور مهم مرزی میان ایران و افغانستان در تجارت و ترانزیت منطقه‌ای.",
       "network.f2.title": "نمونه کریدورهای قاره‌پیما",
@@ -308,7 +312,7 @@
       "network.f3.title": "ارزیابی اختصاصی هر مسیر",
       "network.f3.desc": "هر مسیر به‌صورت جداگانه بر اساس نوع کالا، امکان‌پذیری اجرایی و مقررات ارزیابی می‌شود.",
       "network.mapStatus": "کریدورهای مبدأ تا مقصد",
-      "network.defaultHub": "روی نقاط درخشان هاور یا لمس کنید",
+      "network.defaultHub": "مرز دوغارون (ایران ↔ افغانستان)",
       "network.mapNote": "نمایش مفهومی کریدورهای بین‌المللی متصل‌کننده ایران و افغانستان به اروپا، آسیا، آمریکای شمالی و جنوبی و استرالیا. هر درخواست به‌صورت اختصاصی ارزیابی می‌شود.",
       "trade.eyebrow": "تجارت و محصولات",
       "trade.titlePart1": "تجارت محصولات کشاورزی و",
@@ -324,7 +328,7 @@
       "trade.p3.desc": "ایجاد ارتباط تأمین و فروش برای انواع میوه‌های خشک و خشکبار بر اساس تقاضای بازار.",
       "trade.p4.title": "سایر محصولات",
       "trade.p4.desc": "بررسی درخواست‌های سایر محصولات و اقلام تجاری بر مبنای امکان تأمین و شرایط خریدار.",
-      "trade.inquireBtn": "ثبت استعلام محصول ←",
+      "trade.inquireBtn": "ثبت استعلام محصول",
       "insights.eyebrow": "مقالات و دیدگاه‌های آرنیا",
       "insights.titlePart1": "تحلیل‌ها و دانش",
       "insights.titlePart2": "تجارت و لجستیک جهانی",
@@ -345,7 +349,7 @@
       "contact.p1Name": "محمدرضا پولادی",
       "contact.p2Name": "پولاد پولادی",
       "contact.whatsapp": "واتساپ",
-      "cta.location": "پایگاه: ایران — عملیات بین‌المللی",
+      "cta.location": "پایگاه: ایران (عملیات بین‌المللی)",
       "cta.btnLogistics": "درخواست حمل و ترانزیت",
       "cta.btnTrade": "درخواست تجارت و خشکبار",
       "cta.btnPartner": "همکاری و شراکت تجاری",
@@ -396,7 +400,8 @@
       "nav.insights": "İçgörüler",
       "nav.contact": "İletişim",
       "nav.cta": "Teklif / Bilgi İste",
-      "hero.badge": "ARNIA • KÖKLÜ MİRAS, KÜRESEL VİZYON",
+      "nav.skip": "İçeriğe geç",
+      "hero.slogan": "Köklü Miras, Küresel Vizyon",
       "hero.titleLine1": "Başlangıçtan Varış Noktasına.",
       "hero.titleLine2": "Tek Noktadan Tam Lojistik Çözümü.",
       "hero.desc": "ARNIA, uçtan uca uluslararası lojistik, transit çözümleri, gümrük süreçleri desteği ve tarım ürünleri ticareti sunar. Afganistan'dan Kaliforniya'ya, Sidney'e, Avrupa'ya veya Asya'ya kadar tüm taşıma sürecini tek bir güvenilir iletişim noktasıyla yönetiyoruz.",
@@ -433,7 +438,8 @@
       "services.titlePart1": "Çok Modlu Taşımacılık,",
       "services.titlePart2": "Tek Bir Yolculuk Olarak Yönetilir",
       "services.hint": "Kapsamı, gümrük desteğini görmek ve rota talebi oluşturmak için herhangi bir taşıma kartına tıklayın.",
-      "modes.flipCta": "Detaylar için çevir",
+      "modes.flipCta": "Kapsam ve gümrük",
+      "modes.backBtn": "Geri",
       "modes.quoteBtn": "Bu Mod İçin Talep Gönder",
       "modes.spec.scope": "Kapsam:",
       "modes.spec.best": "İdeal Yükler:",
@@ -473,7 +479,7 @@
       "journey.eyebrow": "NASIL ÇALIŞIRIZ • BAŞLANGIÇTAN VARIŞA",
       "journey.titlePart1": "Tek Sevkiyat.",
       "journey.titlePart2": "Beş Koordineli Adım.",
-      "journey.subtitle": "ARNIA'nın yükünüzü ilk talepten nihai teslimata kadar nasıl kesintisiz yönettiğini görmek için aşağı kaydırın.",
+      "journey.subtitle": "Çıkış hazırlıklarından nihai teslimata kadar her aşama tek bir ekip tarafından yönetilir.",
       "journey.s1.tag": "Adım 01 • Değerlendirme",
       "journey.s1.title": "İhtiyaçlarınızı Anlamak",
       "journey.s1.desc": "Yük detaylarını, kesin çıkış noktasını, nihai varış yerini, takvimi ve yasal gereklilikleri inceliyoruz.",
@@ -500,7 +506,7 @@
       "network.f3.title": "Rotaya Özel Değerlendirme",
       "network.f3.desc": "Her rota, yük gereksinimleri, operasyonel fizibilite ve geçerli düzenlemelere göre ayrı değerlendirilir.",
       "network.mapStatus": "Başlangıçtan Varışa Koridorlar",
-      "network.defaultHub": "Parlayan bir merkeze dokunun veya üzerine gelin",
+      "network.defaultHub": "Doğarun Sınır Kapısı (İran ↔ Afganistan)",
       "network.mapNote": "İran ve Afganistan'ı Avrupa, Asya, Kuzey ve Güney Amerika ile Avustralya'ya bağlayan temsili uluslararası koridorlar. Her sevkiyat rotası ayrı değerlendirilir.",
       "trade.eyebrow": "TİCARET VE ÜRÜNLER",
       "trade.titlePart1": "Tarım Ticareti ve",
@@ -516,7 +522,7 @@
       "trade.p3.desc": "Pazar talebine göre seçkin kuru meyve ürünleri için tedarik ve ticari bağlantılar.",
       "trade.p4.title": "Diğer Ürünler",
       "trade.p4.desc": "Tedarik imkanlarına ve alıcı taleplerine göre değerlendirilen diğer ticari ürünler ve emtialar.",
-      "trade.inquireBtn": "Ürün Talebi Gönder →",
+      "trade.inquireBtn": "Ürün Talebi Gönder",
       "insights.eyebrow": "ARNIA İÇGÖRÜLER VE HABERLER",
       "insights.titlePart1": "Küresel Ticaret ve Lojistik",
       "insights.titlePart2": "Üzerine Perspektifler",
@@ -537,7 +543,7 @@
       "contact.p1Name": "Mohammadreza Pouladi",
       "contact.p2Name": "Poulad Pouladi",
       "contact.whatsapp": "WhatsApp",
-      "cta.location": "Merkez: İran — Küresel Operasyonlar",
+      "cta.location": "Merkez: İran (Küresel Operasyonlar)",
       "cta.btnLogistics": "Lojistik ve Transit Talebi",
       "cta.btnTrade": "Ticaret ve Ürün Talebi",
       "cta.btnPartner": "Genel İş Birliği",
@@ -588,7 +594,8 @@
       "nav.insights": "رؤى ومقالات",
       "nav.contact": "تواصل معنا",
       "nav.cta": "تقديم طلب",
-      "hero.badge": "ARNIA • جذور راسخة في الأصالة، ورؤية عالمية طموحة",
+      "nav.skip": "الانتقال إلى المحتوى",
+      "hero.slogan": "جذور راسخة في الأصالة، ورؤية عالمية طموحة",
       "hero.titleLine1": "من المنشأ إلى الوجهة النهائية.",
       "hero.titleLine2": "حل لوجستي دولي متكامل.",
       "hero.desc": "توفر آرنيا خدمات اللوجستيات الدولية الشاملة، وحلول الترانزيت، ودعم الإجراءات الجمركية، وتجارة المنتجات الزراعية. سواء كانت الشحنة من أفغانستان إلى كاليفورنيا أو سيدني أو أوروبا أو آسيا، ندير الرحلة بالكامل عبر نقطة اتصال واحدة موثوقة.",
@@ -625,7 +632,8 @@
       "services.titlePart1": "شحن متعدد الوسائط،",
       "services.titlePart2": "يُدار كرحلة واحدة متكاملة",
       "services.hint": "انقر على أي بطاقة شحن لقلبها والاطلاع على النطاق والدعم الجمركي وتقديم طلب مسار.",
-      "modes.flipCta": "اقلب للتفاصيل",
+      "modes.flipCta": "النطاق والجمارك",
+      "modes.backBtn": "رجوع",
       "modes.quoteBtn": "استفسر عن هذا المسار",
       "modes.spec.scope": "النطاق:",
       "modes.spec.best": "الأمثل لـ:",
@@ -665,13 +673,13 @@
       "journey.eyebrow": "آلية العمل • من المنشأ إلى الوجهة",
       "journey.titlePart1": "شحنة واحدة.",
       "journey.titlePart2": "خمس خطوات مترابطة.",
-      "journey.subtitle": "مرّر لأسفل لتتابع كيف تدير آرنيا شحنتك باستمرار من الطلب الأول حتى التسليم النهائي.",
+      "journey.subtitle": "تُدار كل مرحلة من ترتيبات المنشأ حتى التسليم النهائي عبر فريق واحد مسؤول.",
       "journey.s1.tag": "الخطوة 01 • التقييم",
       "journey.s1.title": "فهم متطلبات شحنتك بدقة",
       "journey.s1.desc": "مراجعة تفاصيل البضاعة والمنشأ الدقيق والوجهة النهائية والجدول الزمني والمتطلبات التنظيمية.",
       "journey.s2.tag": "الخطوة 02 • تخطيط المسار",
       "journey.s2.title": "تصميم الرحلة الكاملة",
-      "journey.s2.desc": "تحديد أفضل مسار متعدد الوسائط—براً وبحراً وجواً أو عبر السكك—للرحلة بأكملها وليس لمعبر واحد فقط.",
+      "journey.s2.desc": "تحديد أفضل مسار متعدد الوسائط براً وبحراً وجواً أو عبر السكك للرحلة بأكملها وليس لمعبر واحد فقط.",
       "journey.s3.tag": "الخطوة 03 • التنفيذ المتكامل",
       "journey.s3.title": "إدارة عملية النقل بالكامل",
       "journey.s3.desc": "تنفيذ ترتيبات المنشأ وإدارة الترانزيت والتنسيق الجمركي تحت إشراف فريق واحد مسؤول.",
@@ -680,11 +688,11 @@
       "journey.s4.desc": "تواصل واضح حول حالة الشحنة في كل ممر وميناء ونقطة عبور عبر جهة اتصال موحدة.",
       "journey.s5.tag": "الخطوة 05 • التسليم النهائي",
       "journey.s5.title": "إتمام الوصول في السوق المستهدف",
-      "journey.s5.desc": "إدارة ترتيبات جانب الوجهة لإتمام التسليم بأمان في سوقك النهائي—من كاليفورنيا إلى سيدني أو أوروبا.",
+      "journey.s5.desc": "إدارة ترتيبات جانب الوجهة لإتمام التسليم بأمان في سوقك النهائي، من كاليفورنيا إلى سيدني أو أوروبا.",
       "network.eyebrow": "شبكتنا العالمية",
       "network.titlePart1": "ربط المنشأ الإقليمي",
       "network.titlePart2": "بالوجهات العالمية",
-      "network.desc": "بخبرة إقليمية عميقة في إيران وأفغانستان—بما في ذلك معبر دوغارون–إسلام قلعة الاستراتيجي—تدير آرنيا رحلات دولية كاملة بدلاً من مراحل حدودية منفصلة.",
+      "network.desc": "بخبرة إقليمية عميقة في إيران وأفغانستان، بما في ذلك معبر دوغارون–إسلام قلعة الاستراتيجي، تدير آرنيا رحلات دولية كاملة بدلاً من مراحل حدودية منفصلة.",
       "network.f1.title": "معبر دوغارون – إسلام قلعة",
       "network.f1.desc": "بوابة حدودية استراتيجية بين إيران وأفغانستان تخدم الترانزيت والتجارة الإقليمية.",
       "network.f2.title": "أمثلة على الممرات العابرة للقارات",
@@ -692,7 +700,7 @@
       "network.f3.title": "تقييم مخصص لكل مسار",
       "network.f3.desc": "يتم تقييم كل مسار بشكل فردي وفقاً لطبيعة البضاعة والجدوى التشغيلية والأنظمة المعمول بها.",
       "network.mapStatus": "ممرات من المنشأ إلى الوجهة",
-      "network.defaultHub": "مرّر المؤشر أو اضغط على إحدى النقاط المضيئة",
+      "network.defaultHub": "معبر دوغارون (إيران ↔ أفغانستان)",
       "network.mapNote": "ممرات دولية توضيحية تربط إيران وأفغانستان بأوروبا وآسيا وأمريكا الشمالية والجنوبية وأستراليا. يُقيّم كل مسار شحن على حدة.",
       "trade.eyebrow": "التجارة والمنتجات",
       "trade.titlePart1": "التجارة الزراعية و",
@@ -708,7 +716,7 @@
       "trade.p3.desc": "توريد وروابط تجارية لمجموعة مختارة من الفواكه المجففة حسب طلب السوق.",
       "trade.p4.title": "منتجات أخرى",
       "trade.p4.desc": "تقييم طلبات المنتجات والسلع التجارية الأخرى بناءً على إمكانية التوريد ومتطلبات المشتري.",
-      "trade.inquireBtn": "تقديم طلب منتج ←",
+      "trade.inquireBtn": "تقديم طلب منتج",
       "insights.eyebrow": "رؤى وأخبار آرنيا",
       "insights.titlePart1": "رؤى متخصصة حول",
       "insights.titlePart2": "التجارة واللوجستيات العالمية",
@@ -729,7 +737,7 @@
       "contact.p1Name": "محمدرضا بولادي",
       "contact.p2Name": "بولاد بولادي",
       "contact.whatsapp": "واتساب",
-      "cta.location": "المقر: إيران — عمليات دولية",
+      "cta.location": "المقر: إيران (عمليات دولية)",
       "cta.btnLogistics": "طلب شحن وترانزيت",
       "cta.btnTrade": "طلب تجارة ومنتجات",
       "cta.btnPartner": "شراكة وتعاون عام",
@@ -743,7 +751,7 @@
       "modal.tabLogistics": "اللوجستيات",
       "modal.tabTrade": "التجارة والمنتجات",
       "modal.tabPartner": "الشراكات",
-      "modal.finalDestNote": "ملاحظة هامة: يرجى تحديد الوجهة النهائية—وليس أول معبر ترانزيت فقط—حتى نتمكن من تقييم مسار النقل بالكامل من المنشأ إلى الوجهة.",
+      "modal.finalDestNote": "يرجى تحديد الوجهة النهائية، وليس أول معبر ترانزيت فقط، حتى نتمكن من تقييم مسار النقل بالكامل من المنشأ إلى الوجهة.",
       "modal.submitLogistics": "إرسال طلب اللوجستيات",
       "modal.submitTrade": "إرسال طلب التجارة",
       "modal.submitPartner": "إرسال طلب الشراكة",
@@ -868,21 +876,63 @@
     });
   });
 
-  // 3D Flip Cards
+  // 3D Flip Cards (accessible native buttons + card click convenience, no nested interactive roles)
   document.querySelectorAll(".flip-card").forEach((card) => {
-    const toggleFlip = (e) => {
-      if (e.target.closest("button[data-open-modal]")) return;
-      const flipped = card.classList.toggle("is-flipped");
-      card.setAttribute("aria-pressed", String(flipped));
+    const frontTrigger = card.querySelector(".flip-trigger");
+    const backTrigger = card.querySelector(".flip-back-btn");
+
+    const setFlipped = (flipped) => {
+      card.classList.toggle("is-flipped", flipped);
+      if (frontTrigger) frontTrigger.setAttribute("aria-expanded", String(flipped));
     };
-    card.addEventListener("click", toggleFlip);
-    card.addEventListener("keydown", (e) => {
-      if (e.key === "Enter" || e.key === " ") {
-        e.preventDefault();
-        toggleFlip(e);
-      }
+
+    if (frontTrigger) {
+      frontTrigger.addEventListener("click", (e) => {
+        e.stopPropagation();
+        setFlipped(true);
+        if (backTrigger) backTrigger.focus();
+      });
+    }
+
+    if (backTrigger) {
+      backTrigger.addEventListener("click", (e) => {
+        e.stopPropagation();
+        setFlipped(false);
+        if (frontTrigger) frontTrigger.focus();
+      });
+    }
+
+    card.addEventListener("click", (e) => {
+      if (e.target.closest("button, a")) return;
+      setFlipped(!card.classList.contains("is-flipped"));
     });
   });
+
+  // Active Navigation Scroll-Spy (aria-current="location")
+  const navLinks = Array.from(document.querySelectorAll(".nav-links a[href^='#']"));
+  const spySections = navLinks
+    .map((link) => ({ link, el: document.querySelector(link.getAttribute("href")) }))
+    .filter((item) => item.el);
+
+  if (spySections.length) {
+    const spyObserver = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (!entry.isIntersecting) return;
+          const id = "#" + entry.target.id;
+          navLinks.forEach((link) => {
+            if (link.getAttribute("href") === id) {
+              link.setAttribute("aria-current", "location");
+            } else {
+              link.removeAttribute("aria-current");
+            }
+          });
+        });
+      },
+      { rootMargin: "-28% 0px -60% 0px" }
+    );
+    spySections.forEach(({ el }) => spyObserver.observe(el));
+  }
 
   // Interactive Global Corridors Map Hubs
   document.querySelectorAll(".map-hub").forEach((hub) => {
@@ -1020,18 +1070,36 @@
 
   trProductSelect.addEventListener("change", syncCustomProductField);
 
+  let lastFocusedBeforeModal = null;
+  const modalEl = modalBackdrop.querySelector(".modal");
+
+  function getFocusableInModal() {
+    return Array.from(
+      modalEl.querySelectorAll(
+        'button:not([disabled]), a[href], input:not([disabled]), select:not([disabled]), textarea:not([disabled]), [tabindex]:not([tabindex="-1"])'
+      )
+    ).filter((el) => el.offsetParent !== null);
+  }
+
   function openModal(tabKey, opts = {}) {
+    lastFocusedBeforeModal = document.activeElement;
     modalBackdrop.hidden = false;
     document.body.style.overflow = "hidden";
     selectTab(tabKey || "logistics");
     if (opts.mode) document.getElementById("logMode").value = opts.mode;
     if (opts.product) trProductSelect.value = opts.product;
     syncCustomProductField();
+    const activeTabBtn = modalEl.querySelector(".modal-tab.is-active");
+    if (activeTabBtn) activeTabBtn.focus();
   }
 
   function closeModal() {
     modalBackdrop.hidden = true;
     document.body.style.overflow = "";
+    if (lastFocusedBeforeModal && typeof lastFocusedBeforeModal.focus === "function") {
+      lastFocusedBeforeModal.focus();
+      lastFocusedBeforeModal = null;
+    }
   }
 
   document.querySelectorAll("[data-open-modal]").forEach((btn) => {
@@ -1049,8 +1117,23 @@
   });
   window.addEventListener("keydown", (e) => {
     if (e.key === "Escape") {
-      if (!langDropdown.hidden) closeLangMenu();
+      if (!langDropdown.hidden) {
+        closeLangMenu();
+        langToggle.focus();
+      }
       if (!modalBackdrop.hidden) closeModal();
+    } else if (e.key === "Tab" && !modalBackdrop.hidden) {
+      const focusables = getFocusableInModal();
+      if (!focusables.length) return;
+      const first = focusables[0];
+      const last = focusables[focusables.length - 1];
+      if (e.shiftKey && document.activeElement === first) {
+        e.preventDefault();
+        last.focus();
+      } else if (!e.shiftKey && document.activeElement === last) {
+        e.preventDefault();
+        first.focus();
+      }
     }
   });
 

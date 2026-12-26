@@ -15,10 +15,12 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Montserrat:wght@500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=3" />
+  <link rel="stylesheet" href="styles.css?v=5" />
 </head>
 <body>
-  <!-- Top Heritage-Gold Scroll Progress Bar -->
+  <a href="#top" class="skip-link" data-i18n="nav.skip">Skip to content</a>
+
+  <!-- Top Scroll Progress Bar -->
   <div class="scroll-progress" aria-hidden="true">
     <div class="scroll-progress__bar" id="scrollProgressBar"></div>
   </div>
@@ -64,12 +66,7 @@
           </div>
         </div>
 
-        <button type="button" class="btn btn--primary btn--sm" data-open-modal="logistics">
-          <span data-i18n="nav.cta">Request an Inquiry</span>
-          <svg class="icon icon--arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
-            <path d="M5 12h14M13 6l6 6-6 6"/>
-          </svg>
-        </button>
+        <button type="button" class="btn btn--primary btn--sm" data-open-modal="logistics" data-i18n="nav.cta">Request an Inquiry</button>
 
         <button type="button" class="menu-toggle" id="menuToggle" aria-label="Toggle menu" aria-expanded="false">
           <span></span><span></span><span></span>
@@ -96,17 +93,11 @@
       <div class="hero__bg" id="heroParallax" aria-hidden="true">
         <img src="assets/hero-logistics.jpg" alt="" class="hero__img" loading="eager" fetchpriority="high" />
         <div class="hero__overlay"></div>
-        <span class="beacon beacon--1"></span>
-        <span class="beacon beacon--2"></span>
-        <span class="beacon beacon--3"></span>
       </div>
 
       <div class="container hero__content">
         <div class="hero__copy">
-          <div class="pill-badge reveal-up">
-            <span class="pulse-dot" aria-hidden="true"></span>
-            <span data-i18n="hero.badge">ARNIA • ROOTED IN HERITAGE, DRIVEN BY GLOBAL VISION</span>
-          </div>
+          <p class="hero__slogan reveal-up" data-i18n="hero.slogan">Rooted in Heritage, Driven by Global Vision</p>
 
           <h1 id="heroHeading" class="hero__title reveal-up" data-delay="80">
             <span data-i18n="hero.titleLine1">From Origin to Destination.</span>
@@ -118,16 +109,9 @@
           </p>
 
           <div class="hero__cta reveal-up" data-delay="240">
-            <button type="button" class="btn btn--primary btn--lg" data-open-modal="logistics">
-              <span data-i18n="hero.ctaPrimary">Request an Inquiry</span>
-              <svg class="icon icon--arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
-                <path d="M5 12h14M13 6l6 6-6 6"/>
-              </svg>
-            </button>
+            <button type="button" class="btn btn--primary btn--lg" data-open-modal="logistics" data-i18n="hero.ctaPrimary">Request an Inquiry</button>
 
-            <a href="#services" class="btn btn--ghost btn--lg">
-              <span data-i18n="hero.ctaSecondary">Explore Our Services</span>
-            </a>
+            <a href="#services" class="btn btn--ghost btn--lg" data-i18n="hero.ctaSecondary">Explore Our Services</a>
           </div>
 
           <!-- Truthful Brand Pillars (Grounded in Client Brief — Zero Fabricated Stats) -->
@@ -184,7 +168,6 @@
       <div class="container">
         <div class="about__grid">
           <div class="about__story reveal-up">
-            <span class="eyebrow" data-i18n="about.eyebrow">ABOUT ARNIA</span>
             <h2 class="section__title">
               <span data-i18n="about.titlePart1">Built on Heritage.</span>
               <span class="text-gradient" data-i18n="about.titlePart2">Focused on Global Trade.</span>
@@ -213,44 +196,28 @@
               <img src="assets/arnia-logo-dark.png?v=4" alt="ARNIA Global Trade & Logistics — Rooted in Heritage, Driven by Global Vision" loading="lazy" />
             </div>
             <div class="values-panel__head">
-              <span class="eyebrow" data-i18n="values.eyebrow">OUR CORE VALUES</span>
               <h3 data-i18n="values.title">One Journey. Full Responsibility.</h3>
             </div>
             <div class="values-list">
               <div class="value-item">
-                <span class="value-item__num">01</span>
-                <div>
-                  <h4 data-i18n="values.v1.title">Responsibility</h4>
-                  <p data-i18n="values.v1.desc">Managing the complete transportation process from origin to final destination.</p>
-                </div>
+                <h4 data-i18n="values.v1.title">Responsibility</h4>
+                <p data-i18n="values.v1.desc">Managing the complete transportation process from origin to final destination.</p>
               </div>
               <div class="value-item">
-                <span class="value-item__num">02</span>
-                <div>
-                  <h4 data-i18n="values.v2.title">Reliability</h4>
-                  <p data-i18n="values.v2.desc">Consistent execution, proactive updates, and dependable commercial follow-through.</p>
-                </div>
+                <h4 data-i18n="values.v2.title">Reliability</h4>
+                <p data-i18n="values.v2.desc">Consistent execution, proactive updates, and dependable commercial follow-through.</p>
               </div>
               <div class="value-item">
-                <span class="value-item__num">03</span>
-                <div>
-                  <h4 data-i18n="values.v3.title">20+ Years Experience</h4>
-                  <p data-i18n="values.v3.desc">Practical know-how shaped by over two decades of family involvement in regional and international corridors.</p>
-                </div>
+                <h4 data-i18n="values.v3.title">20+ Years Experience</h4>
+                <p data-i18n="values.v3.desc">Practical know-how shaped by over two decades of family involvement in regional and international corridors.</p>
               </div>
               <div class="value-item">
-                <span class="value-item__num">04</span>
-                <div>
-                  <h4 data-i18n="values.v4.title">Transparency</h4>
-                  <p data-i18n="values.v4.desc">Realistic expectations, honest routing evaluations, and regulatory compliance.</p>
-                </div>
+                <h4 data-i18n="values.v4.title">Transparency</h4>
+                <p data-i18n="values.v4.desc">Realistic expectations, honest routing evaluations, and regulatory compliance.</p>
               </div>
               <div class="value-item">
-                <span class="value-item__num">05</span>
-                <div>
-                  <h4 data-i18n="values.v5.title">Global Perspective</h4>
-                  <p data-i18n="values.v5.desc">Connecting Iran and Afghanistan with North America, Europe, Asia, Australia, and beyond.</p>
-                </div>
+                <h4 data-i18n="values.v5.title">Global Perspective</h4>
+                <p data-i18n="values.v5.desc">Connecting Iran and Afghanistan with North America, Europe, Asia, Australia, and beyond.</p>
               </div>
             </div>
           </div>
@@ -262,42 +229,32 @@
     <section id="services" class="section modes">
       <div class="container">
         <div class="section__head reveal-up">
-          <div>
-            <span class="eyebrow" data-i18n="services.eyebrow">OUR SERVICES &amp; MULTIMODAL CHANNELS</span>
-            <h2 class="section__title">
-              <span data-i18n="services.titlePart1">Multimodal Freight,</span>
-              <span class="text-gradient" data-i18n="services.titlePart2">Managed as One Journey</span>
-            </h2>
-          </div>
-          <p class="section__hint" data-i18n="services.hint">
-            Click any transport card to flip it and inspect scope, customs support, and submit a route inquiry.
-          </p>
+          <h2 class="section__title">
+            <span data-i18n="services.titlePart1">Multimodal Freight,</span>
+            <span class="text-gradient" data-i18n="services.titlePart2">Managed as One Journey</span>
+          </h2>
         </div>
 
         <!-- 4 Interactive 3D Flip Cards -->
         <div class="modes-grid">
-          <article class="flip-card reveal-tilt" data-delay="0" tabindex="0" role="button" aria-pressed="false">
+          <article class="flip-card reveal-tilt" data-delay="0">
             <div class="flip-card__inner">
               <div class="flip-card__front">
                 <div class="flip-card__media">
                   <img src="assets/air-freight.jpg" alt="Air Freight Solutions" loading="lazy" />
-                  <span class="mode-tag">01</span>
                 </div>
                 <div class="flip-card__body">
                   <h3 data-i18n="modes.air.title">Air Freight</h3>
                   <p data-i18n="modes.air.short">Priority air transportation management for time-sensitive and high-value international cargo.</p>
                   <div class="flip-card__footer">
-                    <span class="flip-cue" data-i18n="modes.flipCta">Flip for details</span>
-                    <span class="circle-arrow" aria-hidden="true">
-                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-                    </span>
+                    <button type="button" class="flip-trigger" aria-expanded="false" data-i18n="modes.flipCta">View scope &amp; customs</button>
                   </div>
                 </div>
               </div>
               <div class="flip-card__back">
-                <div>
-                  <span class="eyebrow" data-i18n="modes.air.badge">AIR CARGO SOLUTIONS</span>
+                <div class="flip-card__back-head">
                   <h3 data-i18n="modes.air.title">Air Freight</h3>
+                  <button type="button" class="flip-back-btn" data-i18n="modes.backBtn">Back</button>
                 </div>
                 <ul class="spec-list">
                   <li><span data-i18n="modes.spec.scope">Scope:</span> <strong data-i18n="modes.air.scope">Origin-to-destination air &amp; last-mile delivery</strong></li>
@@ -309,28 +266,24 @@
             </div>
           </article>
 
-          <article class="flip-card reveal-tilt" data-delay="90" tabindex="0" role="button" aria-pressed="false">
+          <article class="flip-card reveal-tilt" data-delay="90">
             <div class="flip-card__inner">
               <div class="flip-card__front">
                 <div class="flip-card__media">
                   <img src="assets/ocean-freight.jpg" alt="Ocean Freight Solutions" loading="lazy" />
-                  <span class="mode-tag">02</span>
                 </div>
                 <div class="flip-card__body">
                   <h3 data-i18n="modes.ocean.title">Ocean Freight</h3>
                   <p data-i18n="modes.ocean.short">End-to-end container shipping (FCL &amp; LCL) connecting regional ports with global destinations.</p>
                   <div class="flip-card__footer">
-                    <span class="flip-cue" data-i18n="modes.flipCta">Flip for details</span>
-                    <span class="circle-arrow" aria-hidden="true">
-                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-                    </span>
+                    <button type="button" class="flip-trigger" aria-expanded="false" data-i18n="modes.flipCta">View scope &amp; customs</button>
                   </div>
                 </div>
               </div>
               <div class="flip-card__back">
-                <div>
-                  <span class="eyebrow" data-i18n="modes.ocean.badge">FCL / LCL CONTAINER</span>
+                <div class="flip-card__back-head">
                   <h3 data-i18n="modes.ocean.title">Ocean Freight</h3>
+                  <button type="button" class="flip-back-btn" data-i18n="modes.backBtn">Back</button>
                 </div>
                 <ul class="spec-list">
                   <li><span data-i18n="modes.spec.scope">Scope:</span> <strong data-i18n="modes.ocean.scope">Port-to-port &amp; complete inland destination delivery</strong></li>
@@ -342,28 +295,24 @@
             </div>
           </article>
 
-          <article class="flip-card reveal-tilt" data-delay="180" tabindex="0" role="button" aria-pressed="false">
+          <article class="flip-card reveal-tilt" data-delay="180">
             <div class="flip-card__inner">
               <div class="flip-card__front">
                 <div class="flip-card__media">
                   <img src="assets/road-freight.jpg" alt="Road & Cross-Border Transit" loading="lazy" />
-                  <span class="mode-tag">03</span>
                 </div>
                 <div class="flip-card__body">
                   <h3 data-i18n="modes.road.title">Road &amp; Transit</h3>
                   <p data-i18n="modes.road.short">Cross-border road transportation and regional transit through Iran, Afghanistan, and neighboring corridors.</p>
                   <div class="flip-card__footer">
-                    <span class="flip-cue" data-i18n="modes.flipCta">Flip for details</span>
-                    <span class="circle-arrow" aria-hidden="true">
-                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-                    </span>
+                    <button type="button" class="flip-trigger" aria-expanded="false" data-i18n="modes.flipCta">View scope &amp; customs</button>
                   </div>
                 </div>
               </div>
               <div class="flip-card__back">
-                <div>
-                  <span class="eyebrow" data-i18n="modes.road.badge">REGIONAL &amp; CROSS-BORDER</span>
+                <div class="flip-card__back-head">
                   <h3 data-i18n="modes.road.title">Road &amp; Transit</h3>
+                  <button type="button" class="flip-back-btn" data-i18n="modes.backBtn">Back</button>
                 </div>
                 <ul class="spec-list">
                   <li><span data-i18n="modes.spec.scope">Scope:</span> <strong data-i18n="modes.road.scope">Overland transit &amp; multimodal port connection</strong></li>
@@ -375,28 +324,24 @@
             </div>
           </article>
 
-          <article class="flip-card reveal-tilt" data-delay="270" tabindex="0" role="button" aria-pressed="false">
+          <article class="flip-card reveal-tilt" data-delay="270">
             <div class="flip-card__inner">
               <div class="flip-card__front">
                 <div class="flip-card__media">
                   <img src="assets/rail-freight.jpg" alt="Rail Freight Corridors" loading="lazy" />
-                  <span class="mode-tag">04</span>
                 </div>
                 <div class="flip-card__body">
                   <h3 data-i18n="modes.rail.title">Rail Freight</h3>
                   <p data-i18n="modes.rail.short">Balanced speed and cost across Eurasian rail corridors for heavy containerized cargo.</p>
                   <div class="flip-card__footer">
-                    <span class="flip-cue" data-i18n="modes.flipCta">Flip for details</span>
-                    <span class="circle-arrow" aria-hidden="true">
-                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-                    </span>
+                    <button type="button" class="flip-trigger" aria-expanded="false" data-i18n="modes.flipCta">View scope &amp; customs</button>
                   </div>
                 </div>
               </div>
               <div class="flip-card__back">
-                <div>
-                  <span class="eyebrow" data-i18n="modes.rail.badge">EURASIA RAIL CORRIDORS</span>
+                <div class="flip-card__back-head">
                   <h3 data-i18n="modes.rail.title">Rail Freight</h3>
+                  <button type="button" class="flip-back-btn" data-i18n="modes.backBtn">Back</button>
                 </div>
                 <ul class="spec-list">
                   <li><span data-i18n="modes.spec.scope">Scope:</span> <strong data-i18n="modes.rail.scope">Intermodal rail transit integrated with road &amp; sea</strong></li>
@@ -435,13 +380,12 @@
     <section id="journey" class="section journey">
       <div class="container">
         <div class="section__head section__head--center reveal-up">
-          <span class="eyebrow" data-i18n="journey.eyebrow">HOW WE WORK • FROM ORIGIN TO DESTINATION</span>
           <h2 class="section__title">
             <span data-i18n="journey.titlePart1">One Shipment.</span>
             <span class="text-gradient" data-i18n="journey.titlePart2">Five Coordinated Steps.</span>
           </h2>
           <p class="section__subtitle" data-i18n="journey.subtitle">
-            Scroll down to follow how ARNIA manages your cargo continuously from initial inquiry to final destination handover.
+            Every stage from initial origin arrangements to final destination handover managed by one team.
           </p>
         </div>
 
@@ -502,7 +446,6 @@
     <section id="network" class="section network">
       <div class="container network__grid">
         <div class="network__info reveal-up">
-          <span class="eyebrow" data-i18n="network.eyebrow">OUR NETWORK</span>
           <h2 class="section__title">
             <span data-i18n="network.titlePart1">Connecting Regional Origins</span>
             <span class="text-gradient" data-i18n="network.titlePart2">to Global Destinations</span>
@@ -547,11 +490,8 @@
         <!-- Interactive Glowing Global Corridors Map (Full World incl. North & South America) -->
         <div class="globe-card reveal-up" data-delay="140">
           <div class="globe-card__header">
-            <span class="live-chip">
-              <span class="pulse-dot" aria-hidden="true"></span>
-              <span data-i18n="network.mapStatus">Origin-to-Destination Corridors</span>
-            </span>
-            <span class="globe-card__hub" id="activeHubLabel" data-i18n="network.defaultHub">Hover or tap a destination hub</span>
+            <span class="live-chip" data-i18n="network.mapStatus">Origin-to-Destination Corridors</span>
+            <span class="globe-card__hub" id="activeHubLabel" data-i18n="network.defaultHub">Dogharoun Gateway (Iran ↔ Afghanistan)</span>
           </div>
 
           <div class="trade-map" role="img" aria-label="Illustrative world trade map connecting Iran and Afghanistan Dogharoun gateway to Europe, Asia, Australia, North America, and South America">
@@ -671,13 +611,10 @@
     <section id="trade" class="section trade">
       <div class="container">
         <div class="section__head reveal-up">
-          <div>
-            <span class="eyebrow" data-i18n="trade.eyebrow">TRADE &amp; PRODUCTS</span>
-            <h2 class="section__title">
-              <span data-i18n="trade.titlePart1">Agricultural Trade &amp;</span>
-              <span class="text-gradient" data-i18n="trade.titlePart2">Premium Dried Fruits</span>
-            </h2>
-          </div>
+          <h2 class="section__title">
+            <span data-i18n="trade.titlePart1">Agricultural Trade &amp;</span>
+            <span class="text-gradient" data-i18n="trade.titlePart2">Premium Dried Fruits</span>
+          </h2>
           <p class="section__hint" data-i18n="trade.hint">
             Connecting suppliers, importers, and international buyers with integrated logistics evaluation.
           </p>
@@ -725,13 +662,10 @@
     <section id="insights" class="section insights">
       <div class="container">
         <div class="section__head reveal-up">
-          <div>
-            <span class="eyebrow" data-i18n="insights.eyebrow">ARNIA INSIGHTS &amp; NEWS</span>
-            <h2 class="section__title">
-              <span data-i18n="insights.titlePart1">Perspectives on</span>
-              <span class="text-gradient" data-i18n="insights.titlePart2">Global Trade &amp; Logistics</span>
-            </h2>
-          </div>
+          <h2 class="section__title">
+            <span data-i18n="insights.titlePart1">Perspectives on</span>
+            <span class="text-gradient" data-i18n="insights.titlePart2">Global Trade &amp; Logistics</span>
+          </h2>
           <p class="section__hint" data-i18n="insights.disclaimer">
             Informational editorial topics covering cross-border commerce, routes, and commodities; not legal or regulatory advice.
           </p>
@@ -764,7 +698,6 @@
       <div class="container">
         <div class="cta-banner reveal-up">
           <div class="cta-banner__copy">
-            <span class="eyebrow" data-i18n="cta.eyebrow">LET'S CONNECT</span>
             <h2 data-i18n="cta.title">One Connection. A Complete Journey.</h2>
             <p data-i18n="cta.desc">Whether you need an international shipment managed from origin to destination, agricultural sourcing, or commercial partnership, select the right inquiry path below.</p>
             <div class="contact-cards">
@@ -879,13 +812,13 @@
       </div>
 
       <div class="modal-tabs" role="tablist">
-        <button type="button" class="modal-tab is-active" data-tab="logistics" role="tab" aria-selected="true" data-i18n="modal.tabLogistics">Logistics</button>
-        <button type="button" class="modal-tab" data-tab="trade" role="tab" aria-selected="false" data-i18n="modal.tabTrade">Trade &amp; Products</button>
-        <button type="button" class="modal-tab" data-tab="partnership" role="tab" aria-selected="false" data-i18n="modal.tabPartner">Partnership</button>
+        <button type="button" class="modal-tab is-active" data-tab="logistics" role="tab" aria-selected="true" aria-controls="panelLogistics" data-i18n="modal.tabLogistics">Logistics</button>
+        <button type="button" class="modal-tab" data-tab="trade" role="tab" aria-selected="false" aria-controls="panelTrade" data-i18n="modal.tabTrade">Trade &amp; Products</button>
+        <button type="button" class="modal-tab" data-tab="partnership" role="tab" aria-selected="false" aria-controls="panelPartnership" data-i18n="modal.tabPartner">Partnership</button>
       </div>
 
       <!-- Tab 1: Logistics & Transit Inquiry -->
-      <form class="modal__panel" id="panelLogistics">
+      <form class="modal__panel" id="panelLogistics" role="tabpanel">
         <p class="modal__note" data-i18n="modal.finalDestNote">Important: Please specify the final destination—not only the first transit border—so we can evaluate the complete origin-to-destination route.</p>
         <div class="form-grid">
           <div class="form-row">
@@ -941,7 +874,7 @@
       </form>
 
       <!-- Tab 2: Trade & Product Inquiry -->
-      <form class="modal__panel" id="panelTrade" hidden>
+      <form class="modal__panel" id="panelTrade" role="tabpanel" hidden>
         <div class="form-grid">
           <div class="form-row">
             <label for="trName" data-i18n="form.name">Full Name</label>
@@ -993,7 +926,7 @@
       </form>
 
       <!-- Tab 3: General Partnership Inquiry -->
-      <form class="modal__panel" id="panelPartnership" hidden>
+      <form class="modal__panel" id="panelPartnership" role="tabpanel" hidden>
         <div class="form-grid">
           <div class="form-row">
             <label for="ptName" data-i18n="form.name">Full Name</label>
@@ -1029,6 +962,6 @@
     </div>
   </div>
 
-  <script src="app.js?v=4"></script>
+  <script src="app.js?v=5"></script>
 </body>
 </html>
