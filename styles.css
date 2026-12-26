@@ -164,11 +164,11 @@ html[dir="rtl"] .scroll-progress__bar {
   height: 44px;
   width: auto;
   border-radius: 10px;
-  border: 1px solid rgba(216, 197, 165, 0.42);
-  background: #0d262e;
-  padding: 2px;
+  border: 1.5px solid rgba(166, 110, 78, 0.72);
+  background: var(--ivory);
+  padding: 4px 6px;
   flex-shrink: 0;
-  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35), 0 0 12px rgba(166, 110, 78, 0.22);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.28), 0 0 14px rgba(166, 110, 78, 0.2);
   transition: transform 200ms ease, border-color 200ms ease;
 }
 
@@ -781,15 +781,16 @@ html[dir="rtl"] .eyebrow {
   margin-bottom: 1.35rem;
   border-radius: var(--radius-md);
   overflow: hidden;
-  border: 1px solid rgba(216, 197, 165, 0.34);
-  background: #0d262e;
-  box-shadow: 0 14px 32px rgba(0, 0, 0, 0.45);
+  border: 1.5px solid rgba(166, 110, 78, 0.56);
+  background: var(--ivory);
+  padding: 0.95rem 1.2rem;
+  box-shadow: 0 14px 32px rgba(4, 14, 18, 0.42);
 }
 
 .brand-crest img {
   width: 100%;
   height: auto;
-  max-height: 215px;
+  max-height: 220px;
   object-fit: contain;
   margin: 0 auto;
 }
@@ -1533,13 +1534,14 @@ html[dir="rtl"] .feature-pill:hover { transform: translateX(-4px); }
 
 .footer__logo-frame {
   display: inline-block;
-  max-width: 225px;
+  max-width: 230px;
   border-radius: 14px;
   overflow: hidden;
-  border: 1px solid rgba(216, 197, 165, 0.35);
-  background: #0d262e;
+  border: 1.5px solid rgba(166, 110, 78, 0.52);
+  background: var(--ivory);
+  padding: 0.7rem 0.9rem;
   margin-bottom: 0.85rem;
-  box-shadow: 0 12px 26px rgba(0, 0, 0, 0.38);
+  box-shadow: 0 12px 26px rgba(4, 14, 18, 0.38);
 }
 
 .footer__logo-frame img {
