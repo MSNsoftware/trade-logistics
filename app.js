@@ -13,6 +13,7 @@
       "nav.contact": "Contact",
       "nav.cta": "Request an Inquiry",
       "nav.skip": "Skip to content",
+      "nav.backToTop": "Back to top",
       "hero.slogan": "Rooted in Heritage, Driven by Global Vision",
       "hero.titleLine1": "From Origin to Destination.",
       "hero.titleLine2": "One Complete Logistics Solution.",
@@ -207,6 +208,7 @@
       "nav.contact": "تماس با ما",
       "nav.cta": "ثبت درخواست",
       "nav.skip": "پرش به محتوای اصلی",
+      "nav.backToTop": "بازگشت به بالا",
       "hero.slogan": "ریشه‌دار در اصالت، پیشرو با نگاه جهانی",
       "hero.titleLine1": "از مبدأ تا مقصد نهایی.",
       "hero.titleLine2": "یک راهکار کامل لجستیک بین‌المللی.",
@@ -401,6 +403,7 @@
       "nav.contact": "İletişim",
       "nav.cta": "Teklif / Bilgi İste",
       "nav.skip": "İçeriğe geç",
+      "nav.backToTop": "Yukarı çık",
       "hero.slogan": "Köklü Miras, Küresel Vizyon",
       "hero.titleLine1": "Başlangıçtan Varış Noktasına.",
       "hero.titleLine2": "Tek Noktadan Tam Lojistik Çözümü.",
@@ -595,6 +598,7 @@
       "nav.contact": "تواصل معنا",
       "nav.cta": "تقديم طلب",
       "nav.skip": "الانتقال إلى المحتوى",
+      "nav.backToTop": "العودة إلى الأعلى",
       "hero.slogan": "جذور راسخة في الأصالة، ورؤية عالمية طموحة",
       "hero.titleLine1": "من المنشأ إلى الوجهة النهائية.",
       "hero.titleLine2": "حل لوجستي دولي متكامل.",
@@ -802,6 +806,7 @@
   const langDropdown = document.getElementById("langDropdown");
   const langOptions = Array.from(document.querySelectorAll(".lang-option"));
   const scrollProgressBar = document.getElementById("scrollProgressBar");
+  const backToTopBtn = document.getElementById("backToTop");
   const navbar = document.getElementById("navbar");
   const heroParallax = document.getElementById("heroParallax");
   const timeline = document.getElementById("journeyTimeline");
@@ -841,6 +846,11 @@
       const input = document.getElementById(id);
       if (input) input.placeholder = text;
     });
+
+    if (backToTopBtn && dict["nav.backToTop"]) {
+      backToTopBtn.setAttribute("aria-label", dict["nav.backToTop"]);
+      backToTopBtn.setAttribute("title", dict["nav.backToTop"]);
+    }
 
     document.title = dict["meta.title"];
     closeLangMenu();
@@ -1007,6 +1017,13 @@
     scrollProgressBar.style.transform = `scaleX(${Math.min(Math.max(scrollY / maxScroll, 0), 1)})`;
     navbar.classList.toggle("is-scrolled", scrollY > 36);
 
+    if (backToTopBtn) {
+      const showTop = scrollY > 420;
+      backToTopBtn.classList.toggle("is-visible", showTop);
+      backToTopBtn.setAttribute("aria-hidden", String(!showTop));
+      backToTopBtn.tabIndex = showTop ? 0 : -1;
+    }
+
     if (!reduceMotion && heroParallax && scrollY < window.innerHeight * 1.2) {
       heroParallax.style.transform = `translate3d(0, ${scrollY * 0.22}px, 0)`;
     }
@@ -1028,6 +1045,12 @@
       requestAnimationFrame(handleScroll);
     }
   }, { passive: true });
+
+  if (backToTopBtn) {
+    backToTopBtn.addEventListener("click", () => {
+      window.scrollTo({ top: 0, behavior: reduceMotion ? "auto" : "smooth" });
+    });
+  }
 
   // 3-Tab Inquiry Modal
   const modalBackdrop = document.getElementById("modalBackdrop");
