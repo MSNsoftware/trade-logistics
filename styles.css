@@ -1490,7 +1490,7 @@ html[dir="rtl"] .feature-pill:hover { transform: translateX(-4px); }
   border: none;
   background: transparent;
   padding: 0;
-  margin-bottom: 0.9rem;
+  margin-bottom: 0;
   box-shadow: none;
 }
 
@@ -1537,12 +1537,6 @@ html[dir="rtl"] .feature-pill:hover { transform: translateX(-4px); }
   color: var(--gold-light);
   font-weight: 600;
   font-size: 0.92rem;
-}
-
-.footer__langs {
-  margin: 0;
-  font-size: 0.82rem;
-  color: #b9c9ce;
 }
 
 .footer__col {
@@ -1838,7 +1832,7 @@ html[dir="rtl"] .feature-pill:hover { transform: translateX(-4px); }
 
   .footer__logo-frame {
     max-width: 196px;
-    margin-bottom: 0.65rem;
+    margin-bottom: 0;
   }
 
   .footer__col h4 {
