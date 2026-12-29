@@ -15,7 +15,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Montserrat:wght@500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=13" />
+  <link rel="stylesheet" href="styles.css?v=17" />
 </head>
 <body>
   <a href="#top" class="skip-link" data-i18n="nav.skip">Skip to content</a>
@@ -719,41 +719,100 @@
           <div class="cta-banner__copy">
             <h2 data-i18n="cta.title">One Connection. A Complete Journey.</h2>
             <p data-i18n="cta.desc">Whether you need an international shipment managed from origin to destination, agricultural sourcing, or commercial partnership, select the right inquiry path below.</p>
-            <div class="contact-cards">
-              <a class="contact-chip" href="mailto:arnia.globaltl@gmail.com">
-                <span class="contact-chip__icon" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m3.5 7 8.5 6 8.5-6"/></svg>
-                </span>
-                <span class="contact-chip__body">
-                  <small data-i18n="contact.emailLabel">Official Email</small>
-                  <strong dir="ltr">arnia.globaltl@gmail.com</strong>
-                </span>
-              </a>
+            <div class="contact-hub">
+              <div class="contact-hub__group">
+                <div class="contact-hub__head">
+                  <h3 class="contact-hub__title" data-i18n="contact.phonesTitle">Phone Numbers</h3>
+                  <p class="contact-hub__meta" data-i18n="contact.management">Management: Pouladi</p>
+                </div>
 
-              <div class="contact-chip">
-                <span class="contact-chip__icon" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92Z"/></svg>
-                </span>
-                <span class="contact-chip__body">
-                  <small data-i18n="contact.p1Name">Mohammadreza Pouladi</small>
-                  <span class="contact-chip__links">
-                    <a href="tel:+989151294118" dir="ltr">+98 915 129 4118</a>
-                    <a class="wa-pill" href="https://wa.me/989151294118" target="_blank" rel="noopener noreferrer" data-i18n="contact.whatsapp">WhatsApp</a>
-                  </span>
-                </span>
+                <div class="contact-hub__phones">
+                  <div class="contact-hub__phone-row">
+                    <a class="contact-hub__item contact-hub__item--phone" href="tel:+989151294118">
+                      <svg class="contact-hub__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92Z"/>
+                      </svg>
+                      <span dir="ltr">+98 915 129 4118</span>
+                    </a>
+                    <div class="contact-hub__messengers">
+                      <a class="msg-btn msg-btn--tg" href="https://t.me/+989151294118" target="_blank" rel="noopener noreferrer" aria-label="Message on Telegram" title="Message on Telegram" data-i18n-aria="contact.telegramAria">
+                        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                          <path d="M21.94 4.34a1 1 0 0 0-1.08-.19L2.9 11.46a1 1 0 0 0 .06 1.88l4.53 1.54 1.76 5.45a.8.8 0 0 0 1.36.31l2.58-2.61 4.65 3.43a1 1 0 0 0 1.57-.58L22.1 5.43a1 1 0 0 0-.16-1.09ZM9.1 14.12l8.93-5.63-6.85 6.84-.27 3.22-1.4-4.3-.41-.13Z"/>
+                        </svg>
+                      </a>
+                      <a class="msg-btn msg-btn--wa" href="https://wa.me/989151294118" target="_blank" rel="noopener noreferrer" aria-label="Message on WhatsApp" title="Message on WhatsApp" data-i18n-aria="contact.whatsappAria">
+                        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                          <path d="M12.04 2a9.9 9.9 0 0 0-8.52 14.95L2 22l5.2-1.46A9.9 9.9 0 1 0 12.04 2Zm5.8 14.08c-.24.68-1.4 1.3-1.94 1.38-.5.08-1.13.11-1.82-.11a16.6 16.6 0 0 1-1.65-.61c-2.9-1.25-4.8-4.18-4.94-4.37-.15-.2-1.18-1.57-1.18-3s.75-2.12 1.02-2.41c.26-.3.58-.37.77-.37h.55c.18 0 .42-.07.65.5.24.58.82 2 .89 2.15.07.14.12.31.02.5-.1.2-.15.32-.29.49-.15.17-.31.38-.44.5-.15.15-.3.3-.13.6.17.3.76 1.25 1.63 2.02 1.12 1 2.07 1.31 2.36 1.46.29.15.46.12.63-.07.17-.2.73-.85.92-1.14.2-.29.39-.24.65-.14.27.1 1.69.8 1.98.94.29.15.48.22.55.34.08.12.08.7-.16 1.38Z"/>
+                        </svg>
+                      </a>
+                    </div>
+                  </div>
+
+                  <div class="contact-hub__phone-row">
+                    <a class="contact-hub__item contact-hub__item--phone" href="tel:+989159290244">
+                      <svg class="contact-hub__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92Z"/>
+                      </svg>
+                      <span dir="ltr">+98 915 929 0244</span>
+                    </a>
+                    <div class="contact-hub__messengers">
+                      <a class="msg-btn msg-btn--tg" href="https://t.me/+989159290244" target="_blank" rel="noopener noreferrer" aria-label="Message on Telegram" title="Message on Telegram" data-i18n-aria="contact.telegramAria">
+                        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                          <path d="M21.94 4.34a1 1 0 0 0-1.08-.19L2.9 11.46a1 1 0 0 0 .06 1.88l4.53 1.54 1.76 5.45a.8.8 0 0 0 1.36.31l2.58-2.61 4.65 3.43a1 1 0 0 0 1.57-.58L22.1 5.43a1 1 0 0 0-.16-1.09ZM9.1 14.12l8.93-5.63-6.85 6.84-.27 3.22-1.4-4.3-.41-.13Z"/>
+                        </svg>
+                      </a>
+                      <a class="msg-btn msg-btn--wa" href="https://wa.me/989159290244" target="_blank" rel="noopener noreferrer" aria-label="Message on WhatsApp" title="Message on WhatsApp" data-i18n-aria="contact.whatsappAria">
+                        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                          <path d="M12.04 2a9.9 9.9 0 0 0-8.52 14.95L2 22l5.2-1.46A9.9 9.9 0 1 0 12.04 2Zm5.8 14.08c-.24.68-1.4 1.3-1.94 1.38-.5.08-1.13.11-1.82-.11a16.6 16.6 0 0 1-1.65-.61c-2.9-1.25-4.8-4.18-4.94-4.37-.15-.2-1.18-1.57-1.18-3s.75-2.12 1.02-2.41c.26-.3.58-.37.77-.37h.55c.18 0 .42-.07.65.5.24.58.82 2 .89 2.15.07.14.12.31.02.5-.1.2-.15.32-.29.49-.15.17-.31.38-.44.5-.15.15-.3.3-.13.6.17.3.76 1.25 1.63 2.02 1.12 1 2.07 1.31 2.36 1.46.29.15.46.12.63-.07.17-.2.73-.85.92-1.14.2-.29.39-.24.65-.14.27.1 1.69.8 1.98.94.29.15.48.22.55.34.08.12.08.7-.16 1.38Z"/>
+                        </svg>
+                      </a>
+                    </div>
+                  </div>
+                </div>
               </div>
 
-              <div class="contact-chip">
-                <span class="contact-chip__icon" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92Z"/></svg>
-                </span>
-                <span class="contact-chip__body">
-                  <small data-i18n="contact.p2Name">Poulad Pouladi</small>
-                  <span class="contact-chip__links">
-                    <a href="tel:+989155290244" dir="ltr">+98 915 529 0244</a>
-                    <a class="wa-pill" href="https://wa.me/989155290244" target="_blank" rel="noopener noreferrer" data-i18n="contact.whatsapp">WhatsApp</a>
-                  </span>
-                </span>
+              <div class="contact-hub__group">
+                <div class="contact-hub__head">
+                  <h3 class="contact-hub__title" data-i18n="contact.digitalTitle">Email &amp; Online</h3>
+                </div>
+
+                <div class="contact-hub__list">
+                  <a class="contact-hub__item" href="mailto:arnia.globaltl@gmail.com">
+                    <svg class="contact-hub__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <rect x="3" y="5" width="18" height="14" rx="2.5"/>
+                      <path d="m3.5 7 8.5 6 8.5-6"/>
+                    </svg>
+                    <span class="sr-only" data-i18n="contact.emailSr">Email</span>
+                    <span dir="ltr">arnia.globaltl@gmail.com</span>
+                  </a>
+
+                  <a class="contact-hub__item" href="https://arniaglobaltl.com" target="_blank" rel="noopener noreferrer">
+                    <svg class="contact-hub__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <circle cx="12" cy="12" r="9"/>
+                      <path d="M3.6 9h16.8M3.6 15h16.8M12 3a14.5 14.5 0 0 0 0 18M12 3a14.5 14.5 0 0 1 0 18"/>
+                    </svg>
+                    <span class="sr-only" data-i18n="contact.websiteSr">Website</span>
+                    <span dir="ltr">arniaglobaltl.com</span>
+                  </a>
+
+                  <a class="contact-hub__item" href="https://www.instagram.com/arnia.global/" target="_blank" rel="noopener noreferrer">
+                    <svg class="contact-hub__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <rect x="3" y="3" width="18" height="18" rx="5"/>
+                      <circle cx="12" cy="12" r="4"/>
+                      <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/>
+                    </svg>
+                    <span class="sr-only" data-i18n="contact.instagramSr">Instagram</span>
+                    <span dir="ltr">arnia.global</span>
+                  </a>
+
+                  <div class="contact-hub__item contact-hub__item--static">
+                    <svg class="contact-hub__icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                      <path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14c-.33-.04-1.56-.14-2.86-.14-2.71 0-4.64 1.66-4.64 4.7v2.8H7v4h3V22h4v-8.5Z"/>
+                    </svg>
+                    <span class="sr-only" data-i18n="contact.facebookSr">Facebook</span>
+                    <span dir="ltr">Arnia Global Trade &amp; Logistics</span>
+                  </div>
+                </div>
               </div>
             </div>
           </div>
@@ -798,19 +857,30 @@
 
         <div class="footer__col footer__col--contact">
           <h4 data-i18n="footer.contactTitle">Direct Contact</h4>
+          <div class="footer__person footer__person--phones">
+            <small data-i18n="contact.management">Management: Pouladi</small>
+            <div class="footer__phones-stack">
+              <a href="tel:+989151294118" dir="ltr">+98 915 129 4118</a>
+              <a href="tel:+989159290244" dir="ltr">+98 915 929 0244</a>
+            </div>
+          </div>
           <div class="footer__person">
             <small data-i18n="contact.emailLabel">Official Email</small>
             <a href="mailto:arnia.globaltl@gmail.com" dir="ltr">arnia.globaltl@gmail.com</a>
           </div>
           <div class="footer__person">
-            <small data-i18n="contact.p1Name">Mohammadreza Pouladi</small>
-            <a href="tel:+989151294118" dir="ltr">+98 915 129 4118</a>
+            <small data-i18n="contact.websiteSr">Website</small>
+            <a href="https://arniaglobaltl.com" target="_blank" rel="noopener noreferrer" dir="ltr">arniaglobaltl.com</a>
           </div>
           <div class="footer__person">
-            <small data-i18n="contact.p2Name">Poulad Pouladi</small>
-            <a href="tel:+989155290244" dir="ltr">+98 915 529 0244</a>
+            <small data-i18n="contact.instagramSr">Instagram</small>
+            <a href="https://www.instagram.com/arnia.global/" target="_blank" rel="noopener noreferrer" dir="ltr">arnia.global</a>
           </div>
-          <span class="footer__location" data-i18n="cta.location">Base: Iran — Global Operations</span>
+          <div class="footer__person">
+            <small data-i18n="contact.facebookSr">Facebook</small>
+            <span class="footer__value" dir="ltr">Arnia Global Trade &amp; Logistics</span>
+          </div>
+          <span class="footer__location" data-i18n="cta.location">Base: Iran (Global Operations)</span>
         </div>
       </div>
 
@@ -991,6 +1061,6 @@
     </div>
   </div>
 
-  <script src="app.js?v=8"></script>
+  <script src="app.js?v=10"></script>
 </body>
 </html>

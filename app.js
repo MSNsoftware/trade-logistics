@@ -159,9 +159,15 @@
       "cta.title": "One Connection. Trade & Logistics Aligned.",
       "cta.desc": "Whether you need international sourcing, freight and transit coordination, customs support, or import-export cooperation, select the right inquiry path below.",
       "contact.emailLabel": "Official Email",
-      "contact.p1Name": "Mohammadreza Pouladi",
-      "contact.p2Name": "Poulad Pouladi",
-      "contact.whatsapp": "WhatsApp",
+      "contact.phonesTitle": "Phone Numbers",
+      "contact.management": "Management: Pouladi",
+      "contact.digitalTitle": "Email & Online",
+      "contact.telegramAria": "Message on Telegram",
+      "contact.whatsappAria": "Message on WhatsApp",
+      "contact.emailSr": "Email",
+      "contact.websiteSr": "Website",
+      "contact.instagramSr": "Instagram",
+      "contact.facebookSr": "Facebook",
       "cta.location": "Base: Iran (Global Operations)",
       "cta.btnLogistics": "Logistics & Transit Inquiry",
       "cta.btnTrade": "Trade & Product Inquiry",
@@ -359,9 +365,15 @@
       "cta.title": "یک ارتباط واحد. تجارت و لجستیک یکپارچه.",
       "cta.desc": "چه به دنبال تأمین کالا، مدیریت حمل و ترانزیت، پشتیبانی گمرکی یا همکاری صادرات و واردات باشید، مسیر درخواست مناسب خود را انتخاب کنید.",
       "contact.emailLabel": "ایمیل رسمی",
-      "contact.p1Name": "محمدرضا پولادی",
-      "contact.p2Name": "پولاد پولادی",
-      "contact.whatsapp": "واتساپ",
+      "contact.phonesTitle": "شماره‌های تماس",
+      "contact.management": "مدیریت: پولادی",
+      "contact.digitalTitle": "ایمیل و شبکه‌های ارتباطی",
+      "contact.telegramAria": "پیام در تلگرام",
+      "contact.whatsappAria": "پیام در واتساپ",
+      "contact.emailSr": "ایمیل",
+      "contact.websiteSr": "وب‌سایت",
+      "contact.instagramSr": "اینستاگرام",
+      "contact.facebookSr": "فیسبوک",
       "cta.location": "پایگاه: ایران (عملیات بین‌المللی)",
       "cta.btnLogistics": "درخواست حمل و ترانزیت",
       "cta.btnTrade": "درخواست تجارت و خشکبار",
@@ -559,9 +571,15 @@
       "cta.title": "Tek Bağlantı. Ticaret ve Lojistik Uyumlu.",
       "cta.desc": "Uluslararası tedarik, taşımacılık ve transit koordinasyonu, gümrük desteği veya ithalat-ihracat iş birliği için uygun talep yolunu seçin.",
       "contact.emailLabel": "Resmi E-posta",
-      "contact.p1Name": "Mohammadreza Pouladi",
-      "contact.p2Name": "Poulad Pouladi",
-      "contact.whatsapp": "WhatsApp",
+      "contact.phonesTitle": "Telefon Numaraları",
+      "contact.management": "Yönetim: Pouladi",
+      "contact.digitalTitle": "E-posta ve Çevrimiçi",
+      "contact.telegramAria": "Telegram'dan mesaj gönder",
+      "contact.whatsappAria": "WhatsApp'tan mesaj gönder",
+      "contact.emailSr": "E-posta",
+      "contact.websiteSr": "Web sitesi",
+      "contact.instagramSr": "Instagram",
+      "contact.facebookSr": "Facebook",
       "cta.location": "Merkez: İran (Küresel Operasyonlar)",
       "cta.btnLogistics": "Lojistik ve Transit Talebi",
       "cta.btnTrade": "Ticaret ve Ürün Talebi",
@@ -759,9 +777,15 @@
       "cta.title": "اتصال واحد. تجارة ولوجستيات متكاملة.",
       "cta.desc": "سواء كنت بحاجة إلى توريد سلع، أو تنسيق شحن وترانزيت، أو دعم جمركي، أو تعاون في الاستيراد والتصدير، اختر مسار الطلب المناسب أدناه.",
       "contact.emailLabel": "البريد الإلكتروني الرسمي",
-      "contact.p1Name": "محمدرضا بولادي",
-      "contact.p2Name": "بولاد بولادي",
-      "contact.whatsapp": "واتساب",
+      "contact.phonesTitle": "أرقام الهاتف",
+      "contact.management": "الإدارة: بولادي",
+      "contact.digitalTitle": "البريد والمنصات الرقمية",
+      "contact.telegramAria": "مراسلة عبر تيليجرام",
+      "contact.whatsappAria": "مراسلة عبر واتساب",
+      "contact.emailSr": "البريد الإلكتروني",
+      "contact.websiteSr": "الموقع الإلكتروني",
+      "contact.instagramSr": "إنستغرام",
+      "contact.facebookSr": "فيسبوك",
       "cta.location": "المقر: إيران (عمليات دولية)",
       "cta.btnLogistics": "طلب شحن وترانزيت",
       "cta.btnTrade": "طلب تجارة ومنتجات",
@@ -858,6 +882,14 @@
       const key = el.getAttribute("data-i18n");
       if (dict[key]) {
         el.textContent = dict[key];
+      }
+    });
+
+    document.querySelectorAll("[data-i18n-aria]").forEach((el) => {
+      const key = el.getAttribute("data-i18n-aria");
+      if (dict[key]) {
+        el.setAttribute("aria-label", dict[key]);
+        el.setAttribute("title", dict[key]);
       }
     });
 
